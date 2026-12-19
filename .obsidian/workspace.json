@@ -1,0 +1,295 @@
+{
+  "main": {
+    "id": "84c6655443b0718a",
+    "type": "split",
+    "children": [
+      {
+        "id": "ab36552a47261957",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cf6cb4acf4d8e112",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "publish/Character Lore/Bronzehead/Bronzehead.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bronzehead"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d688346d9a6c940a",
+    "type": "split",
+    "children": [
+      {
+        "id": "4688d21728e0d2e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "59c29fcb8507008e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f2e5e5bc3cfe325a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "edda7591feaaec50",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 234.5
+  },
+  "right": {
+    "id": "f99c05b45200cca1",
+    "type": "split",
+    "children": [
+      {
+        "id": "6875e0f8f1a9ec5e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "94d0fcad64654c65",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Database - Sleeping Soldiers.base",
+                "viewName": "View"
+              },
+              "icon": "lucide-table",
+              "title": "Database - Sleeping Soldiers"
+            }
+          },
+          {
+            "id": "ee3a7b9a3c40e771",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Pasted image 20261219173620.png",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "751c45aabcecec75",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Pasted image 20261219173620.png",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "8dd55614e1cb792a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4b6f8aff8f7223de",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "03e5ce8f599f58a9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Pasted image 20261219173620.png",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "63cfe1604fa768a5",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {
+                "calendar": "ID_c94bfb1b8b08",
+                "ephemeral": {
+                  "viewState": 1,
+                  "displaying": {
+                    "day": 14,
+                    "month": 6,
+                    "year": 7781
+                  },
+                  "displayDayNumber": false,
+                  "displaySeasonColors": true,
+                  "interpolateColors": true,
+                  "displayMoons": true,
+                  "displayWeather": true,
+                  "location": ""
+                },
+                "id": "ID_f94979caf9c8"
+              },
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
+            }
+          },
+          {
+            "id": "3b464bef482278ba",
+            "type": "leaf",
+            "state": {
+              "type": "initiative-tracker-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "initiative-tracker-view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 477.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "initiative-tracker:Initiative Tracker Encounter Builder": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-git:Open Git source control": false,
+      "calendarium:Open Calendarium": false
+    }
+  },
+  "active": "cf6cb4acf4d8e112",
+  "lastOpenFiles": [
+    "Database - Sleeping Soldiers.base",
+    "README.md",
+    "Semester Goalsetting.md",
+    "Pasted image 20261219173620.png",
+    "Character Lore/MAIN CHARACTER ROSTER.md",
+    "remote vault/publish/accepted-markdown-metadata.md",
+    "remote vault/publish/publish-your-obsidian-notes-with-linked-blog-starter.md",
+    "remote vault/publish/update-publish-settings-github-actions.md",
+    "remote vault/publish/works-out-of-the-box-with-markdown-files.md",
+    "remote vault/publish/deploy-a-custom-linked-blog-starter.md",
+    "remote vault/publish/reinventing-the-wheel.md",
+    "file:C:/Users/docto/Downloads/SLEEPING SOLDIERS - Capstone.md",
+    "remote vault/publish/statically-generated.md",
+    "remote vault/publish/home.md",
+    "remote vault/publish/get-project-id-account-id-and-token-vercel.md",
+    "remote vault/publish/connect-obsidian-vault-with-github.md",
+    "remote vault/README.md",
+    "remote vault/publish/how-linked-blog-starter-works.md",
+    "remote vault/publish/attachments/clone-or-download-github.png",
+    "remote vault/publish/install-linked-blog-starter-locally.md",
+    "remote vault/publish/attachments/vercel-project-id.png",
+    "remote vault/publish/attachments/vercel-create-token.png",
+    "remote vault/publish/attachments/vercel-account-id.png",
+    "remote vault/publish/attachments/publish-dir-yml.png",
+    "remote vault/publish/attachments/how-linked-blog-starter-works.png",
+    "remote vault/publish/attachments/github-secrets-vercel.png",
+    "remote vault/publish/attachments/fork-linked-blog-starter-md.png",
+    "remote vault/publish/attachments/fn-website-demo.gif",
+    "remote vault/publish/linked-blog-starter-does-not-reinvent-wheel.md",
+    "remote vault/publish/attachments",
+    "remote vault/publish",
+    "remote vault",
+    "Character Lore/Jolan/Jolan Character Board.canvas",
+    "World Lore/Religion.md",
+    "World Lore/Pelagopia.md",
+    "World Lore/Roclagh Tradition.md",
+    "Character Lore/Ganadie/Ganadie Lazo.md",
+    "World Lore/THE CONTINENTAL WORLD OF HEMIPHION.md",
+    "World Lore/White Circle.md",
+    "World Lore/City States/Zvelendein.md",
+    "Character Lore/Ganadie/Ganadie Character Board.canvas",
+    "World Lore/City States",
+    "World Lore/Nations",
+    "Character Lore/Aliyah",
+    "Character Lore/Bronzehead",
+    "Character Lore/Ganadie",
+    "Character Lore/Yukku"
+  ]
+}

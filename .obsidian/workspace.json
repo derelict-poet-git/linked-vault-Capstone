@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publish/World Lore/Religion.md",
+                "file": "Semester Goalsetting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Religion"
+              "title": "Semester Goalsetting"
             }
           }
         ]
@@ -188,8 +188,9 @@
             "type": "leaf",
             "state": {
               "type": "CALENDARIUM",
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
             }
           },
           {
@@ -198,8 +199,8 @@
             "state": {
               "type": "initiative-tracker-view",
               "state": {},
-              "icon": "dices",
-              "title": "Initiative Tracker"
+              "icon": "lucide-ghost",
+              "title": "initiative-tracker-view"
             }
           }
         ]
@@ -217,15 +218,16 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
+      "calendarium:Open Calendarium": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "initiative-tracker:Initiative Tracker Encounter Builder": false,
       "templater-obsidian:Templater": false,
-      "obsidian-git:Open Git source control": false,
-      "calendarium:Open Calendarium": false
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "cf6cb4acf4d8e112",
   "lastOpenFiles": [
+    "publish/World Lore/Religion.md",
     "publish/World Lore/Eroth Gaur and the Azgon Crown.md",
     "publish/World Lore/Keylwind.md",
     "publish/Character Lore/Bronzehead/Bronzehead.md",
@@ -266,7 +268,6 @@
     "World Lore/Pelagopia.md",
     "World Lore/Roclagh Tradition.md",
     "Character Lore/Ganadie/Ganadie Lazo.md",
-    "World Lore/THE CONTINENTAL WORLD OF HEMIPHION.md",
     "Character Lore/Ganadie/Ganadie Character Board.canvas",
     "World Lore/City States",
     "World Lore/Nations",

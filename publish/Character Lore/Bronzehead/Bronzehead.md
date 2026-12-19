@@ -5,3 +5,5 @@ It took four years for him to fully comprehend this state.   He could obey order
 Nearby guardsmen and operators were shouting about a mistake, a bad command, and suddenly an anomaly.  This one wasn’t supposed to act out of turn, none of them were designed that way.   He ripped through the unprepared masters and powered his way through the busy streets of Nefas.   Pursuers failed to catch him before he had fully fled the city, as he stumbled into the wilds.   
 
 This nameless one is eventually dubbed Bronzehead by Jolan, recalling ancient tales of the early and primitive wars using bronze.  Wars fought with more brawn than brain, where grace and honor had barely begun to form.
+
+What if titanium im losing it

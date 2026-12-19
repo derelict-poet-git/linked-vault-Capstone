@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Semester Goalsetting.md",
+                "file": "publish/World Lore/Keylwind.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Semester Goalsetting"
+              "title": "Keylwind"
             }
           }
         ]
@@ -188,9 +188,8 @@
             "type": "leaf",
             "state": {
               "type": "CALENDARIUM",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "CALENDARIUM"
+              "icon": "CALENDARIUM",
+              "title": "Calendarium"
             }
           },
           {
@@ -199,8 +198,8 @@
             "state": {
               "type": "initiative-tracker-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "initiative-tracker-view"
+              "icon": "dices",
+              "title": "Initiative Tracker"
             }
           }
         ]
@@ -218,22 +217,24 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "calendarium:Open Calendarium": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "initiative-tracker:Initiative Tracker Encounter Builder": false,
       "templater-obsidian:Templater": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "calendarium:Open Calendarium": false
     }
   },
   "active": "cf6cb4acf4d8e112",
   "lastOpenFiles": [
-    "publish/World Lore/Religion.md",
     "publish/World Lore/Eroth Gaur and the Azgon Crown.md",
-    "publish/World Lore/Keylwind.md",
+    "publish/World Lore/THE CONTINENTAL WORLD OF HEMIPHION.md",
+    "publish/World Lore/White Circle.md",
     "publish/Character Lore/Bronzehead/Bronzehead.md",
+    "Semester Goalsetting.md",
+    "publish/World Lore/Religion.md",
+    "publish/World Lore/Keylwind.md",
     "Database - Sleeping Soldiers.base",
     "README.md",
-    "Semester Goalsetting.md",
     "Pasted image 20261219173620.png",
     "Character Lore/MAIN CHARACTER ROSTER.md",
     "remote vault/publish/accepted-markdown-metadata.md",
@@ -266,8 +267,6 @@
     "Character Lore/Jolan/Jolan Character Board.canvas",
     "World Lore/Religion.md",
     "World Lore/Pelagopia.md",
-    "World Lore/Roclagh Tradition.md",
-    "Character Lore/Ganadie/Ganadie Lazo.md",
     "Character Lore/Ganadie/Ganadie Character Board.canvas",
     "World Lore/City States",
     "World Lore/Nations",

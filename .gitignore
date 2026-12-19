@@ -1,1 +1,6 @@
 **/**.DS_Store
+workspace.json
+workspace-mobile.json
+core-plugins-migration.json
+cache
+IndexedDB

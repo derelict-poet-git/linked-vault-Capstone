@@ -1,0 +1,1 @@
+An independent congregation of five leaders that range from various places out in the Wastes.  They convene to settle territorial disputes, share commodities, and unite against common foes.   Unfortunately, the courtiers often have their own interests at the front of their minds.

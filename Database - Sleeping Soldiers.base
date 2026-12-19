@@ -1,0 +1,10 @@
+views:
+  - type: table
+    name: View
+    order:
+      - file.name
+      - file.links
+      - file.tags
+    sort: []
+    columnSize:
+      file.links: 799

@@ -1,7 +1,7 @@
 {
 	"nodes":[
 		{"id":"5ab79c87d4036718","type":"file","file":"publish/Character Lore/Aliyah/Aliyah Cheikh.md","x":-820,"y":-763,"width":400,"height":840},
-		{"id":"a6189ad4a7c1ad44","x":-420,"y":-763,"width":400,"height":298,"type":"file","file":"schoenwomen.jpg"}
+		{"id":"a6189ad4a7c1ad44","type":"file","file":"publish/Image bin/schoenwomen.jpg","x":-420,"y":-763,"width":400,"height":298}
 	],
 	"edges":[]
 }

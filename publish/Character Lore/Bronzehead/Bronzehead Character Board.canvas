@@ -1,6 +1,8 @@
 {
 	"nodes":[
-		{"id":"442573a6a904648b","x":-520,"y":-620,"width":400,"height":876,"type":"file","file":"publish/Character Lore/Bronzehead/Bronzehead.md"}
+		{"id":"442573a6a904648b","type":"file","file":"publish/Character Lore/Bronzehead/Bronzehead.md","x":-840,"y":-760,"width":400,"height":876},
+		{"id":"e60ed4e39a7289ec","x":-440,"y":-760,"width":265,"height":400,"type":"file","file":"publish/Image bin/91ce2aa28d00c04162f554d3cbdde953.jpg"},
+		{"id":"54676708cfe34355","x":-840,"y":140,"width":250,"height":292,"type":"text","text":"Media/Inspo to draw from: \nMADGOD\nLove death robots\n9\nWarforged / Eberron\nCyberpunk \nDoom\n"}
 	],
 	"edges":[]
 }

@@ -5,7 +5,9 @@
 		{"id":"c4d5e5ddac900ce5","type":"file","file":"publish/Image bin/Picture2.jpg","x":-120,"y":-97,"width":400,"height":327},
 		{"id":"409bb2f96aace80e","type":"file","file":"publish/Image bin/Byzantine-1280x640.jpg","x":-120,"y":230,"width":400,"height":200},
 		{"id":"7bc2164b258306c0","x":-120,"y":430,"width":400,"height":220,"type":"file","file":"publish/Image bin/Pasted image 20261222125155.png"},
-		{"id":"4c4224073d2105fb","x":280,"y":430,"width":400,"height":287,"type":"file","file":"publish/Image bin/Stargazer1_B8C51A.webp"}
+		{"id":"4c4224073d2105fb","x":280,"y":430,"width":400,"height":287,"type":"file","file":"publish/Image bin/Stargazer1_B8C51A.webp"},
+		{"id":"2d1a6c4126849da6","x":280,"y":224,"width":400,"height":206,"type":"file","file":"publish/Image bin/Pasted image 20261222125849.png"},
+		{"id":"daf73c4a9daf951a","x":-120,"y":650,"width":400,"height":331,"type":"file","file":"publish/Image bin/images 3.jpg"}
 	],
 	"edges":[]
 }

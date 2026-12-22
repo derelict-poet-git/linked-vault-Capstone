@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Nera Regaliz.md",
+                "file": "publish/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Nera Regaliz"
+              "title": "THE CONTINENTAL WORLD OF HEMIPHION"
             }
           }
         ]
@@ -268,17 +268,25 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "c4ce9f42aa132e13",
+  "active": "59c29fcb8507008e",
   "lastOpenFiles": [
-    "Corpus.md",
-    "Nera Regaliz.md",
+    "publish/World Lore/Historical Cast",
+    "publish/World Lore/Cultural",
+    "publish/World Lore/Regional",
+    "publish/World Lore/Regional/Territories",
+    "publish/World Lore/Regional/Continents",
+    "publish/World Lore/Sapient Species",
+    "publish/World Lore/Regional/Faction Strongholds",
+    "publish/World Lore/Regional/Faction Strongholds/Archon, Confluence.md",
     "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
+    "publish/World Lore/Historical Cast/Nera Regaliz.md",
+    "publish/World Lore/Sapient Species/Corpus.md",
     "publish/Character Lore/MAIN CHARACTER ROSTER.md",
-    "Pelagopian.md",
+    "publish/World Lore/Sapient Species/Pelagopian.md",
     "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "publish/Character Lore/Aliyah/Aliyah Cheikh.md",
     "publish/Character Lore/Yukku/Yukku Character Board.canvas",
-    "publish/World Lore/Keylwind.md",
+    "publish/World Lore/Regional/Keylwind.md",
     "Database - Sleeping Soldiers.base",
     "publish/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "publish/Character Lore/Bronzehead/Bronzehead.md",
@@ -296,32 +304,24 @@
     "publish/Image bin/Ultron_avengers_2_(1).webp",
     "Untitled.md",
     "publish/Character Lore/Ganadie/Ganadie Lazo.md",
-    "publish/World Lore/Pelagopia.md",
-    "publish/World Lore/Sami.md",
+    "publish/World Lore/Regional/Pelagopia.md",
+    "publish/World Lore/Sapient Species/Sami.md",
     "20261219.md",
-    "publish/World Lore/Eroth Gaur and the Azgon Crown.md",
-    "publish/World Lore/THE CONTINENTAL WORLD OF HEMIPHION.md",
-    "publish/World Lore/White Circle.md",
+    "publish/World Lore/Historical Cast/Eroth Gaur and the Azgon Crown.md",
+    "publish/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
+    "publish/World Lore/Cultural/White Circle.md",
     "Semester Goalsetting.md",
-    "publish/World Lore/Religion.md",
+    "publish/World Lore/Cultural/Religion.md",
     "README.md",
     "Character Lore/MAIN CHARACTER ROSTER.md",
     "remote vault/publish/accepted-markdown-metadata.md",
     "remote vault/publish/publish-your-obsidian-notes-with-linked-blog-starter.md",
     "remote vault/publish/update-publish-settings-github-actions.md",
     "remote vault/publish/works-out-of-the-box-with-markdown-files.md",
-    "remote vault/publish/deploy-a-custom-linked-blog-starter.md",
-    "remote vault/publish/reinventing-the-wheel.md",
     "remote vault/publish/attachments",
     "remote vault/publish",
     "remote vault",
     "Character Lore/Jolan/Jolan Character Board.canvas",
-    "Character Lore/Ganadie/Ganadie Character Board.canvas",
-    "World Lore/City States",
-    "World Lore/Nations",
-    "Character Lore/Aliyah",
-    "Character Lore/Bronzehead",
-    "Character Lore/Ganadie",
-    "Character Lore/Yukku"
+    "Character Lore/Ganadie/Ganadie Character Board.canvas"
   ]
 }

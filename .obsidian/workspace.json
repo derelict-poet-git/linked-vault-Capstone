@@ -15,8 +15,8 @@
               "state": {
                 "file": "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
                 "viewState": {
-                  "x": -86,
-                  "y": 217,
+                  "x": 7,
+                  "y": 248.5,
                   "zoom": 0
                 }
               },
@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 234.5
+    "width": 234.5,
+    "collapsed": true
   },
   "right": {
     "id": "f99c05b45200cca1",
@@ -221,7 +222,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 477.5
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -243,6 +244,7 @@
   "active": "cf6cb4acf4d8e112",
   "lastOpenFiles": [
     "20261219.md",
+    "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "publish/Character Lore/Jolan/Jolan Character Board.canvas",
     "Sami.md",
     "publish/Character Lore/MAIN CHARACTER ROSTER.md",
@@ -271,7 +273,6 @@
     "remote vault/README.md",
     "remote vault/publish/how-linked-blog-starter-works.md",
     "remote vault/publish/attachments/clone-or-download-github.png",
-    "remote vault/publish/install-linked-blog-starter-locally.md",
     "remote vault/publish/attachments/vercel-project-id.png",
     "remote vault/publish/attachments/vercel-create-token.png",
     "remote vault/publish/attachments/vercel-account-id.png",

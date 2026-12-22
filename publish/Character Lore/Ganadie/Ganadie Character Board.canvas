@@ -4,7 +4,9 @@
 		{"id":"307682b2469a5634","type":"file","file":"publish/Image bin/e5e5e4e5437bd906b9ce00ed03edb548.jpg","x":-80,"y":-243,"width":309,"height":400},
 		{"id":"94e360187bc360ca","type":"file","file":"publish/Image bin/d0348d61e9685f6f3d6dd34eeef87563.jpg","x":-80,"y":157,"width":280,"height":280},
 		{"id":"3534e0fc0ba7945e","type":"file","file":"publish/Image bin/17-1.png","x":229,"y":-243,"width":254,"height":399},
-		{"id":"0b40b4b57cfee2c1","type":"file","file":"publish/Image bin/7.png","x":200,"y":157,"width":164,"height":399}
+		{"id":"0b40b4b57cfee2c1","type":"file","file":"publish/Image bin/7.png","x":200,"y":157,"width":164,"height":399},
+		{"id":"c90e3ae5e4b09d32","x":-80,"y":437,"width":280,"height":357,"type":"file","file":"DP-14286-011.jpg"},
+		{"id":"962ca78a5baf290a","x":197,"y":556,"width":223,"height":280,"type":"file","file":"611px-Hans_Holbein_the_Younger_-_Charles_de_Solier_Sieur_de_Morette_-_Google_Art_Project.jpg"}
 	],
 	"edges":[]
 }

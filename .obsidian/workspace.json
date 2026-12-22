@@ -279,12 +279,15 @@
       "templater-obsidian:Templater": false,
       "obsidian-git:Open Git source control": false,
       "pomodoro-timer:Toggle timer panel": false,
-      "calendarium:Open Calendarium": false
+      "calendarium:Open Calendarium": false,
+      "obsidian42-brat:BRAT": false
     }
   },
-  "active": "94d0fcad64654c65",
+  "active": "0ac9d4ceb7b270ef",
   "lastOpenFiles": [
+    "publish/World Lore/Keylwind.md",
     "publish/Character Lore/Yukku/Yukku Character Board.canvas",
+    "Database - Sleeping Soldiers.base",
     "publish/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "publish/Character Lore/Bronzehead/Bronzehead.md",
@@ -308,13 +311,11 @@
     "publish/World Lore/Sami.md",
     "20261219.md",
     "publish/Character Lore/MAIN CHARACTER ROSTER.md",
-    "publish/World Lore/Keylwind.md",
     "publish/World Lore/Eroth Gaur and the Azgon Crown.md",
     "publish/World Lore/THE CONTINENTAL WORLD OF HEMIPHION.md",
     "publish/World Lore/White Circle.md",
     "Semester Goalsetting.md",
     "publish/World Lore/Religion.md",
-    "Database - Sleeping Soldiers.base",
     "README.md",
     "Character Lore/MAIN CHARACTER ROSTER.md",
     "remote vault/publish/accepted-markdown-metadata.md",

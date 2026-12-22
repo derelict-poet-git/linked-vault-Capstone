@@ -8,7 +8,8 @@
 		{"id":"c90e3ae5e4b09d32","type":"file","file":"DP-14286-011.jpg","x":-80,"y":437,"width":280,"height":357},
 		{"id":"962ca78a5baf290a","type":"file","file":"611px-Hans_Holbein_the_Younger_-_Charles_de_Solier_Sieur_de_Morette_-_Google_Art_Project.jpg","x":197,"y":556,"width":223,"height":280},
 		{"id":"59c25458e1fdb227","type":"file","file":"Pasted image 20261222093812.png","x":364,"y":156,"width":284,"height":400},
-		{"id":"bf1574213c2f4ca6","x":648,"y":-243,"width":282,"height":704,"type":"text","text":"Garment terminology:\nWams: doublet or jacket\nWaffenrock: coat or surcoat\nMi-parti: color-blocking/mismatched halves\nPuff and slash: signature tailoring technique for the double-color Over / Under layer, the way this stuff always stands out\nTellerbarret: wide, flat \"plate beret\" hat, which gets loaded with feathers and pins\nCoif: the underhat\nGollar: short cape or shoulder mantle\nSchaube: loose coat or outer robe\nCow mouth / bear paw shoes: square-toed Renaissance shoes, can be slashed to match outfit"}
+		{"id":"bf1574213c2f4ca6","type":"text","text":"Garment terminology:\nWams: doublet or jacket\nWaffenrock: coat or surcoat\nMi-parti: color-blocking/mismatched halves\nPuff and slash: signature tailoring technique for the double-color Over / Under layer, the way this stuff always stands out\nTellerbarret: wide, flat \"plate beret\" hat, which gets loaded with feathers and pins\nCoif: the underhat\nGollar: short cape or shoulder mantle\nSchaube: loose coat or outer robe\nCow mouth / bear paw shoes: square-toed Renaissance shoes, can be slashed to match outfit","x":648,"y":-243,"width":282,"height":704},
+		{"id":"dc04bd557af7a7a5","x":420,"y":556,"width":267,"height":400,"type":"file","file":"malin3.jpeg"}
 	],
 	"edges":[]
 }

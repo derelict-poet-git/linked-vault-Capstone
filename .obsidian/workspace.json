@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publish/World Lore/Cultural/Religion/Zar Krinn.md",
+                "file": "publish/World Lore/Cultural/Religion/Gaurist Transcendentalism.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Zar Krinn"
+              "title": "Gaurist Transcendentalism"
             }
           }
         ]
@@ -239,7 +239,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Finalism.md",
+                "file": "publish/World Lore/Cultural/Religion/Finalism.md",
                 "mode": "source",
                 "source": false
               },
@@ -274,11 +274,14 @@
   },
   "active": "c4ce9f42aa132e13",
   "lastOpenFiles": [
-    "publish/World Lore/Cultural/Religion/Nal'Guz.md",
-    "publish/World Lore/Cultural/Religion/Zar Krinn.md",
+    "publish/World Lore/Historical Cast/Eroth Gaur.md",
+    "publish/World Lore/Cultural/Religion/Gaurist Transcendentalism.md",
     "publish/World Lore/Cultural/Religion/Religion Summary.md",
-    "Finalism.md",
+    "publish/World Lore/Cultural/Religion/Cycle.md",
+    "publish/World Lore/Cultural/Religion/Finalism.md",
+    "publish/World Lore/Sapient Species/Zar Krinn.md",
     "publish/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
+    "publish/World Lore/Cultural/Religion/Nal'Guz.md",
     "publish/World Lore/Regional/Territories/Pelagopia.md",
     "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
     "publish/World Lore/Cultural/Religion",
@@ -321,9 +324,6 @@
     "publish/World Lore/Cultural/Religion/White Circle.md",
     "Semester Goalsetting.md",
     "README.md",
-    "Character Lore/MAIN CHARACTER ROSTER.md",
-    "remote vault/publish/accepted-markdown-metadata.md",
-    "remote vault/publish/publish-your-obsidian-notes-with-linked-blog-starter.md",
     "remote vault/publish/attachments",
     "Character Lore/Jolan/Jolan Character Board.canvas",
     "Character Lore/Ganadie/Ganadie Character Board.canvas"

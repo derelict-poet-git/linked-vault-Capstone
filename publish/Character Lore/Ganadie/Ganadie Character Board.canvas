@@ -10,7 +10,7 @@
 		{"id":"59c25458e1fdb227","type":"file","file":"publish/Image bin/Pasted image 20261222093812.png","x":364,"y":156,"width":284,"height":400},
 		{"id":"bf1574213c2f4ca6","type":"text","text":"Garment terminology:\nWams: doublet or jacket\nWaffenrock: coat or surcoat\nMi-parti: color-blocking/mismatched halves\nPuff and slash: signature tailoring technique for the double-color Over / Under layer, the way this stuff always stands out\nTellerbarret: wide, flat \"plate beret\" hat, which gets loaded with feathers and pins\nCoif: the underhat\nGollar: short cape or shoulder mantle\nSchaube: loose coat or outer robe\nCow mouth / bear paw shoes: square-toed Renaissance shoes, can be slashed to match outfit","x":648,"y":-243,"width":282,"height":483},
 		{"id":"dc04bd557af7a7a5","type":"file","file":"publish/Image bin/malin3.jpeg","x":420,"y":556,"width":267,"height":400},
-		{"id":"79ce1bb8a81408af","x":668,"y":253,"width":243,"height":369,"type":"text","text":"Elements:\nRings\nBrooches and clasps\nGloves?\nCloak with hood\nFancy sleeves and boot cuffs"}
+		{"id":"79ce1bb8a81408af","type":"text","text":"Elements:\nRings\nBrooches and clasps\nGloves?\nCloak with hood\nFancy sleeves and boot cuffs","x":668,"y":253,"width":243,"height":369}
 	],
 	"edges":[]
 }

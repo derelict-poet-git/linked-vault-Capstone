@@ -30,15 +30,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Aliyah Character Board.canvas",
+                "file": "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
                 "viewState": {
-                  "x": 0,
-                  "y": 0,
+                  "x": -4.5,
+                  "y": 421.5,
                   "zoom": 0
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Aliyah Character Board"
+              "title": "Ganadie Character Board"
             }
           }
         ],
@@ -258,8 +258,10 @@
       "pomodoro-timer:Toggle timer panel": false
     }
   },
-  "active": "ac2a646e066a4480",
+  "active": "e827d57bb8b9b645",
   "lastOpenFiles": [
+    "Pasted image 20261222093812.png",
+    "publish/Character Lore/Ganadie/Ganadie Lazo.md",
     "Aliyah Character Board.canvas",
     "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "Untitled.md",
@@ -268,7 +270,6 @@
     "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "611px-Hans_Holbein_the_Younger_-_Charles_de_Solier_Sieur_de_Morette_-_Google_Art_Project.jpg",
     "DP-14286-011.jpg",
-    "publish/Character Lore/Ganadie/Ganadie Lazo.md",
     "publish/Character Lore/Yukku/Yukku Character Board.canvas",
     "Byzantine-1280x640.jpg",
     "publish/World Lore/Pelagopia.md",

@@ -4,7 +4,10 @@
 		{"id":"e60ed4e39a7289ec","type":"file","file":"publish/Image bin/91ce2aa28d00c04162f554d3cbdde953.jpg","x":-440,"y":-760,"width":265,"height":399},
 		{"id":"54676708cfe34355","type":"text","text":"Media/Inspo to draw from: \nMADGOD\nLove death robots\n9\nWarforged / Eberron\nCyberpunk \nDoom\n","x":-840,"y":140,"width":250,"height":292},
 		{"id":"732dc35370e4cf8e","type":"file","file":"publish/Image bin/hyeonsick-choi-aruana-sick-.jpg","x":-440,"y":-360,"width":308,"height":400},
-		{"id":"8bebd2eb9cd05dee","x":-175,"y":-760,"width":196,"height":400,"type":"file","file":"publish/Image bin/ultron_wallpaper_6.webp"}
+		{"id":"8bebd2eb9cd05dee","x":-175,"y":-760,"width":196,"height":400,"type":"file","file":"publish/Image bin/ultron_wallpaper_6.webp"},
+		{"id":"922f7b89ff4b812a","x":-132,"y":-361,"width":287,"height":400,"type":"file","file":"publish/Image bin/Ultron_avengers_2_(1).webp"},
+		{"id":"3148e073b6cce397","x":-440,"y":40,"width":148,"height":400,"type":"file","file":"publish/Image bin/43370b7d9876da6331befef8b3290c50.jpg"},
+		{"id":"d261bdb2290111ac","x":-292,"y":40,"width":160,"height":400,"type":"file","file":"publish/Image bin/d5g358f-912240d1-66e4-4e42-adfc-04bfd81f8710.jpg"}
 	],
 	"edges":[]
 }

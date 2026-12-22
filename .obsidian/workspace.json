@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publish/Character Lore/MAIN CHARACTER ROSTER.md",
+                "file": "Nera Regaliz.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MAIN CHARACTER ROSTER"
+              "title": "Nera Regaliz"
             }
           }
         ]
@@ -33,12 +33,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pelagopian.md",
+                "file": "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pelagopian"
+              "title": "Bleziyukku “Yukku” Rungzikast"
             }
           }
         ]
@@ -232,8 +232,19 @@
               "icon": "timer",
               "title": "Timer"
             }
+          },
+          {
+            "id": "b4c6ae447f1ecec2",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
           }
-        ]
+        ],
+        "currentTab": 9
       }
     ],
     "direction": "horizontal",
@@ -257,11 +268,13 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "65043dd939aacf32",
+  "active": "c4ce9f42aa132e13",
   "lastOpenFiles": [
+    "Corpus.md",
+    "Nera Regaliz.md",
     "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
-    "Pelagopian.md",
     "publish/Character Lore/MAIN CHARACTER ROSTER.md",
+    "Pelagopian.md",
     "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "publish/Character Lore/Aliyah/Aliyah Cheikh.md",
     "publish/Character Lore/Yukku/Yukku Character Board.canvas",
@@ -299,8 +312,6 @@
     "remote vault/publish/works-out-of-the-box-with-markdown-files.md",
     "remote vault/publish/deploy-a-custom-linked-blog-starter.md",
     "remote vault/publish/reinventing-the-wheel.md",
-    "file:C:/Users/docto/Downloads/SLEEPING SOLDIERS - Capstone.md",
-    "remote vault/publish/statically-generated.md",
     "remote vault/publish/attachments",
     "remote vault/publish",
     "remote vault",

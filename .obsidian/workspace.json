@@ -4,45 +4,70 @@
     "type": "split",
     "children": [
       {
-        "id": "ab36552a47261957",
-        "type": "tabs",
+        "id": "affde61b34ab75dd",
+        "type": "split",
         "children": [
           {
-            "id": "19c7a5bf4a293df1",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
+            "id": "ab36552a47261957",
+            "type": "tabs",
+            "dimension": 72.3419540229885,
+            "children": [
+              {
+                "id": "19c7a5bf4a293df1",
+                "type": "leaf",
+                "state": {
+                  "type": "canvas",
+                  "state": {
+                    "file": "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
+                    "viewState": {
+                      "x": 0,
+                      "y": 0,
+                      "zoom": 0
+                    }
+                  },
+                  "icon": "lucide-layout-dashboard",
+                  "title": "Bronzehead Character Board"
                 }
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Bronzehead Character Board"
-            }
+              {
+                "id": "e827d57bb8b9b645",
+                "type": "leaf",
+                "state": {
+                  "type": "canvas",
+                  "state": {
+                    "file": "publish/Character Lore/Yukku/Yukku Character Board.canvas",
+                    "viewState": {
+                      "x": 70,
+                      "y": 300.5,
+                      "zoom": -0.31870659364355935
+                    }
+                  },
+                  "icon": "lucide-layout-dashboard",
+                  "title": "Yukku Character Board"
+                }
+              }
+            ],
+            "currentTab": 1
           },
           {
-            "id": "e827d57bb8b9b645",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "publish/Character Lore/Yukku/Yukku Character Board.canvas",
-                "viewState": {
-                  "x": 70,
-                  "y": 300.5,
-                  "zoom": -0.31870659364355935
+            "id": "571cad91359bc575",
+            "type": "tabs",
+            "dimension": 27.65804597701149,
+            "children": [
+              {
+                "id": "0ac9d4ceb7b270ef",
+                "type": "leaf",
+                "state": {
+                  "type": "graph",
+                  "state": {},
+                  "icon": "lucide-git-fork",
+                  "title": "Graph view"
                 }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Yukku Character Board"
-            }
+              }
+            ]
           }
         ],
-        "currentTab": 1
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -195,7 +220,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Pasted image 20261219173620.png",
+                "file": "Database - Sleeping Soldiers.base",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -233,19 +258,8 @@
               "icon": "timer",
               "title": "Timer"
             }
-          },
-          {
-            "id": "0ac9d4ceb7b270ef",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
           }
-        ],
-        "currentTab": 9
+        ]
       }
     ],
     "direction": "horizontal",
@@ -268,7 +282,7 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "0ac9d4ceb7b270ef",
+  "active": "94d0fcad64654c65",
   "lastOpenFiles": [
     "publish/Character Lore/Yukku/Yukku Character Board.canvas",
     "publish/Character Lore/Aliyah/Aliyah Character Board.canvas",

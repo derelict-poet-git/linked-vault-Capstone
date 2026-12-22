@@ -11,14 +11,17 @@
             "id": "cf6cb4acf4d8e112",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Sami.md",
-                "mode": "source",
-                "source": false
+                "file": "publish/Character Lore/Jolan/Jolan Character Board.canvas",
+                "viewState": {
+                  "x": 83.5,
+                  "y": 178.82421934501141,
+                  "zoom": -0.5910296283714955
+                }
               },
-              "icon": "lucide-file",
-              "title": "Sami"
+              "icon": "lucide-layout-dashboard",
+              "title": "Jolan Character Board"
             }
           }
         ]
@@ -239,8 +242,8 @@
   },
   "active": "ac2a646e066a4480",
   "lastOpenFiles": [
-    "publish/Character Lore/MAIN CHARACTER ROSTER.md",
     "Sami.md",
+    "publish/Character Lore/MAIN CHARACTER ROSTER.md",
     "publish/World Lore/Keylwind.md",
     "publish/World Lore/Eroth Gaur and the Azgon Crown.md",
     "publish/World Lore/THE CONTINENTAL WORLD OF HEMIPHION.md",

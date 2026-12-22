@@ -97,8 +97,8 @@
     "repelStrength": 10,
     "linkStrength": 1,
     "linkDistance": 250,
-    "scale": 0.36288736930120363,
-    "close": true
+    "scale": 0.7132754626224257,
+    "close": false
   },
   "openInNewTab": false,
   "canonicalizePropertiesWithDataview": true,
@@ -107,21 +107,32 @@
       "id": "default-vault",
       "name": "Default state",
       "engineOptions": {
-        "colorGroups": [],
+        "colorGroups": [
+          {
+            "query": "line:(world)",
+            "color": {
+              "a": 1,
+              "rgb": 8531711
+            }
+          },
+          {
+            "query": "line:(character)",
+            "color": {
+              "a": 1,
+              "rgb": 3735548
+            }
+          }
+        ],
         "search": "",
         "hideUnresolved": false,
         "showAttachments": false,
         "showOrphans": true,
         "showTags": false,
-        "localBacklinks": true,
-        "localForelinks": true,
-        "localInterlinks": false,
-        "localJumps": 1,
         "lineSizeMultiplier": 1,
         "nodeSizeMultiplier": 1,
         "showArrow": false,
         "textFadeMultiplier": 0,
-        "centerStrength": 0.5187132489703118,
+        "centerStrength": 0.518713248970312,
         "linkDistance": 250,
         "linkStrength": 1,
         "repelStrength": 10
@@ -292,8 +303,8 @@
   "arrowColor": "",
   "numberOfCharacters": null,
   "ellipsis": "…",
-  "showOnlyFileName": false,
-  "noExtension": false,
+  "showOnlyFileName": true,
+  "noExtension": true,
   "usePropertiesForName": [],
   "addBackgroundToName": false,
   "nameVerticalOffset": 0,
@@ -332,18 +343,18 @@
   "resetAfterChanges": false,
   "collapsedSettings": {
     "automation": true,
-    "tags": true,
+    "tags": false,
     "properties": true,
     "links": true,
     "arrows": true,
     "folders": true,
     "images": true,
-    "icons": true,
+    "icons": false,
     "focus": true,
     "shapes": true,
     "layers": true,
     "elements-stats": true,
-    "names": true,
+    "names": false,
     "zoom": true,
     "local-graph": true,
     "display": true,

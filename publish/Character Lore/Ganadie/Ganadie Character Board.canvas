@@ -2,7 +2,9 @@
 	"nodes":[
 		{"id":"2595fdd5aa15006d","type":"file","file":"publish/Character Lore/Ganadie/Ganadie Lazo.md","x":-492,"y":-243,"width":400,"height":1143},
 		{"id":"307682b2469a5634","type":"file","file":"publish/Image bin/e5e5e4e5437bd906b9ce00ed03edb548.jpg","x":-80,"y":-243,"width":309,"height":400},
-		{"id":"94e360187bc360ca","type":"file","file":"publish/Image bin/d0348d61e9685f6f3d6dd34eeef87563.jpg","x":-80,"y":157,"width":280,"height":280}
+		{"id":"94e360187bc360ca","type":"file","file":"publish/Image bin/d0348d61e9685f6f3d6dd34eeef87563.jpg","x":-80,"y":157,"width":280,"height":280},
+		{"id":"3534e0fc0ba7945e","type":"file","file":"publish/Image bin/17-1.png","x":229,"y":-243,"width":254,"height":399},
+		{"id":"0b40b4b57cfee2c1","type":"file","file":"publish/Image bin/7.png","x":200,"y":157,"width":164,"height":399}
 	],
 	"edges":[]
 }

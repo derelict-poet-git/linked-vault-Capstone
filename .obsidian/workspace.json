@@ -11,20 +11,35 @@
             "id": "cf6cb4acf4d8e112",
             "type": "leaf",
             "state": {
+              "type": "markdown",
+              "state": {
+                "file": "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bleziyukku “Yukku” Rungzikast"
+            }
+          },
+          {
+            "id": "83d77b5c612b1a5e",
+            "type": "leaf",
+            "state": {
               "type": "canvas",
               "state": {
-                "file": "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
+                "file": "publish/Character Lore/Yukku/Yukku Character Board.canvas",
                 "viewState": {
-                  "x": 7,
-                  "y": 248.5,
+                  "x": -130,
+                  "y": 110,
                   "zoom": 0
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Ganadie Character Board"
+              "title": "Yukku Character Board"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -86,8 +101,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 234.5,
-    "collapsed": true
+    "width": 234.5
   },
   "right": {
     "id": "f99c05b45200cca1",
@@ -241,12 +255,22 @@
       "pomodoro-timer:Toggle timer panel": false
     }
   },
-  "active": "cf6cb4acf4d8e112",
+  "active": "83d77b5c612b1a5e",
   "lastOpenFiles": [
-    "20261219.md",
+    "Byzantine-1280x640.jpg",
+    "publish/World Lore/Pelagopia.md",
+    "publish/World Lore/Sami.md",
+    "publish/Image bin/17-1.png",
     "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
+    "publish/Character Lore/Ganadie/Ganadie Lazo.md",
+    "publish/Character Lore/Yukku/Yukku Character Board.canvas",
+    "publish/Image bin/Picture2.jpg",
+    "publish/Image bin/Picture1.jpg",
+    "Untitled.md",
+    "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
+    "publish/Image bin/7.png",
+    "20261219.md",
     "publish/Character Lore/Jolan/Jolan Character Board.canvas",
-    "Sami.md",
     "publish/Character Lore/MAIN CHARACTER ROSTER.md",
     "publish/World Lore/Keylwind.md",
     "publish/World Lore/Eroth Gaur and the Azgon Crown.md",
@@ -268,19 +292,11 @@
     "file:C:/Users/docto/Downloads/SLEEPING SOLDIERS - Capstone.md",
     "remote vault/publish/statically-generated.md",
     "remote vault/publish/home.md",
-    "remote vault/publish/get-project-id-account-id-and-token-vercel.md",
-    "remote vault/publish/connect-obsidian-vault-with-github.md",
-    "remote vault/README.md",
-    "remote vault/publish/how-linked-blog-starter-works.md",
     "remote vault/publish/attachments/clone-or-download-github.png",
     "remote vault/publish/attachments/vercel-project-id.png",
     "remote vault/publish/attachments/vercel-create-token.png",
     "remote vault/publish/attachments/vercel-account-id.png",
     "remote vault/publish/attachments/publish-dir-yml.png",
-    "remote vault/publish/attachments/how-linked-blog-starter-works.png",
-    "remote vault/publish/attachments/github-secrets-vercel.png",
-    "remote vault/publish/attachments/fork-linked-blog-starter-md.png",
-    "remote vault/publish/attachments/fn-website-demo.gif",
     "remote vault/publish/attachments",
     "remote vault/publish",
     "remote vault",

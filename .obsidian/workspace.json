@@ -32,9 +32,9 @@
               "state": {
                 "file": "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
                 "viewState": {
-                  "x": -4.5,
-                  "y": 421.5,
-                  "zoom": 0
+                  "x": 78,
+                  "y": 545.2695167286246,
+                  "zoom": -0.22085927024541485
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -260,14 +260,15 @@
   },
   "active": "e827d57bb8b9b645",
   "lastOpenFiles": [
-    "Pasted image 20261222093812.png",
     "publish/Character Lore/Ganadie/Ganadie Lazo.md",
+    "publish/Character Lore/Jolan/Jolan Character Board.canvas",
+    "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
+    "Pasted image 20261222093812.png",
     "Aliyah Character Board.canvas",
     "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "Untitled.md",
     "publish/Character Lore/Bronzehead/Bronzehead.md",
     "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
-    "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "611px-Hans_Holbein_the_Younger_-_Charles_de_Solier_Sieur_de_Morette_-_Google_Art_Project.jpg",
     "DP-14286-011.jpg",
     "publish/Character Lore/Yukku/Yukku Character Board.canvas",
@@ -279,7 +280,6 @@
     "publish/Image bin/Picture1.jpg",
     "publish/Image bin/7.png",
     "20261219.md",
-    "publish/Character Lore/Jolan/Jolan Character Board.canvas",
     "publish/Character Lore/MAIN CHARACTER ROSTER.md",
     "publish/World Lore/Keylwind.md",
     "publish/World Lore/Eroth Gaur and the Azgon Crown.md",
@@ -301,7 +301,6 @@
     "remote vault/publish/statically-generated.md",
     "remote vault/publish/home.md",
     "remote vault/publish/attachments/clone-or-download-github.png",
-    "remote vault/publish/attachments/vercel-project-id.png",
     "remote vault/publish/attachments",
     "remote vault/publish",
     "remote vault",

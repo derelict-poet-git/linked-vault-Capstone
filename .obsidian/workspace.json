@@ -248,11 +248,11 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 8
       }
     ],
     "direction": "horizontal",
-    "width": 747.5
+    "width": 415.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -268,14 +268,14 @@
       "templater-obsidian:Templater": false,
       "obsidian-git:Open Git source control": false,
       "pomodoro-timer:Toggle timer panel": false,
-      "calendarium:Open Calendarium": false,
-      "obsidian42-brat:BRAT": false
+      "obsidian42-brat:BRAT": false,
+      "calendarium:Open Calendarium": false
     }
   },
-  "active": "c4ce9f42aa132e13",
+  "active": "ac2a646e066a4480",
   "lastOpenFiles": [
-    "publish/World Lore/Historical Cast/Eroth Gaur.md",
     "publish/World Lore/Cultural/Religion/Gaurist Transcendentalism.md",
+    "publish/World Lore/Historical Cast/Eroth Gaur.md",
     "publish/World Lore/Cultural/Religion/Religion Summary.md",
     "publish/World Lore/Cultural/Religion/Cycle.md",
     "publish/World Lore/Cultural/Religion/Finalism.md",

@@ -1,3 +1,3 @@
 A grisly travesty of a cult that caused the Dead Wars, which marked the end of prosperous eras and set the stage for the current crises affecting Hemiphion.   
 
-Gaurists followed [[Eroth Gaur and the Azgon Crown|Eroth Gaur]], a sage who devised the first and foremost advances in life magics.  
+Gaurists followed [[Eroth Gaur and the Azgon Crown|Eroth Gaur]], a sage who devised the first and foremost advances in necromancy.   Legions of eager patrons, ambitious students, and hopeful poor believed that Gaur could give them new life, new lands, or remake the soul altogether, allowing a sort of Ascendancy.

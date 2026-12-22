@@ -30,15 +30,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
+                "file": "publish/Character Lore/Aliyah/Aliyah Character Board.canvas",
                 "viewState": {
-                  "x": 78,
-                  "y": 545.2695167286246,
-                  "zoom": -0.22085927024541485
+                  "x": -300,
+                  "y": -160,
+                  "zoom": 0
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Ganadie Character Board"
+              "title": "Aliyah Character Board"
             }
           }
         ],
@@ -260,11 +260,13 @@
   },
   "active": "e827d57bb8b9b645",
   "lastOpenFiles": [
+    "schoenwomen.jpg",
+    "publish/Character Lore/Aliyah/Aliyah Cheikh.md",
+    "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "publish/Character Lore/Ganadie/Ganadie Lazo.md",
     "publish/Character Lore/Jolan/Jolan Character Board.canvas",
-    "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "Pasted image 20261222093812.png",
-    "Aliyah Character Board.canvas",
+    "publish/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "Untitled.md",
     "publish/Character Lore/Bronzehead/Bronzehead.md",
@@ -299,7 +301,6 @@
     "remote vault/publish/reinventing-the-wheel.md",
     "file:C:/Users/docto/Downloads/SLEEPING SOLDIERS - Capstone.md",
     "remote vault/publish/statically-generated.md",
-    "remote vault/publish/home.md",
     "remote vault/publish/attachments/clone-or-download-github.png",
     "remote vault/publish/attachments",
     "remote vault/publish",

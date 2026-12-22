@@ -30,15 +30,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
+                "file": "publish/Character Lore/Yukku/Yukku Character Board.canvas",
                 "viewState": {
-                  "x": -224.5,
-                  "y": -275,
+                  "x": -130,
+                  "y": 17,
                   "zoom": 0
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Bronzehead Character Board"
+              "title": "Yukku Character Board"
             }
           }
         ],
@@ -260,6 +260,8 @@
   },
   "active": "e827d57bb8b9b645",
   "lastOpenFiles": [
+    "publish/Image bin/Pasted image 20261222125155.png",
+    "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "publish/Image bin/pavel-shut-254-2-final.jpg",
     "publish/Image bin/Pasted image 20261222124457.png",
     "publish/Image bin/images 2.jpg",
@@ -278,8 +280,6 @@
     "publish/Character Lore/Yukku/Yukku Character Board.canvas",
     "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
     "publish/Character Lore/Jolan/Jolan Character Board.canvas",
-    "publish/Image bin/Pasted image 20261222095924.png",
-    "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "publish/Character Lore/Bronzehead/Bronzehead.md",
     "publish/World Lore/Pelagopia.md",
     "publish/World Lore/Sami.md",

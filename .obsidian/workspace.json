@@ -30,15 +30,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "publish/Character Lore/Jolan/Jolan Character Board.canvas",
+                "file": "publish/Character Lore/Yukku/Yukku Character Board.canvas",
                 "viewState": {
-                  "x": 83.5,
-                  "y": 459,
-                  "zoom": -0.6798306256658911
+                  "x": -130,
+                  "y": 110,
+                  "zoom": 0
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Jolan Character Board"
+              "title": "Yukku Character Board"
             }
           }
         ],
@@ -260,6 +260,8 @@
   },
   "active": "e827d57bb8b9b645",
   "lastOpenFiles": [
+    "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
+    "publish/Character Lore/Jolan/Jolan Character Board.canvas",
     "Pasted image 20261222095924.png",
     "Pasted image 20261222095901.png",
     "vikingdrakt-velkledt-i-vikingetiden_008.jpg",
@@ -269,12 +271,10 @@
     "publish/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "schoenwomen.jpg",
     "publish/Character Lore/Aliyah/Aliyah Cheikh.md",
-    "publish/Character Lore/Jolan/Jolan Character Board.canvas",
     "Pasted image 20261222093812.png",
     "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "Untitled.md",
     "publish/Character Lore/Bronzehead/Bronzehead.md",
-    "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
     "611px-Hans_Holbein_the_Younger_-_Charles_de_Solier_Sieur_de_Morette_-_Google_Art_Project.jpg",
     "DP-14286-011.jpg",
     "publish/Character Lore/Yukku/Yukku Character Board.canvas",
@@ -282,7 +282,6 @@
     "publish/World Lore/Pelagopia.md",
     "publish/World Lore/Sami.md",
     "publish/Image bin/17-1.png",
-    "publish/Image bin/Picture2.jpg",
     "20261219.md",
     "publish/Character Lore/MAIN CHARACTER ROSTER.md",
     "publish/World Lore/Keylwind.md",

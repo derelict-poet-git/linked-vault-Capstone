@@ -202,8 +202,19 @@
               "icon": "dices",
               "title": "Initiative Tracker"
             }
+          },
+          {
+            "id": "ac2a646e066a4480",
+            "type": "leaf",
+            "state": {
+              "type": "timer-view",
+              "state": {},
+              "icon": "timer",
+              "title": "Timer"
+            }
           }
-        ]
+        ],
+        "currentTab": 8
       }
     ],
     "direction": "horizontal",
@@ -222,10 +233,11 @@
       "initiative-tracker:Initiative Tracker Encounter Builder": false,
       "templater-obsidian:Templater": false,
       "obsidian-git:Open Git source control": false,
-      "calendarium:Open Calendarium": false
+      "calendarium:Open Calendarium": false,
+      "pomodoro-timer:Toggle timer panel": false
     }
   },
-  "active": "cf6cb4acf4d8e112",
+  "active": "ac2a646e066a4480",
   "lastOpenFiles": [
     "publish/Character Lore/MAIN CHARACTER ROSTER.md",
     "Sami.md",

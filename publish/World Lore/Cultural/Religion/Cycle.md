@@ -1,0 +1,1 @@
+The universal Cycle is a fluctuating, entropic force

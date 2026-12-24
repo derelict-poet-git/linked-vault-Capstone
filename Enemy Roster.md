@@ -1,5 +1,7 @@
-Sapients
+## Militant
+Nefassian Minuteman
+Nefassian Knight
+Nefassian 
+## Wildlings
 
-Wildlings
-
-Constructs
+## Constructs

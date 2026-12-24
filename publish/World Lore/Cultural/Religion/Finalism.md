@@ -1,3 +1,8 @@
+A belief structure focused on mortality and life as extremely concrete aspects of existence, seeking the end of perversions of life's natural ending or starting point.   Finalism is a worldview that opposes necromancy, resuscitation from natural-cause mortality, and the harvesting, storage, and use of mana that is external from one's own body.
+
+
+
+
 **The Holy Doctrine** 
 Forever, all Life is equally and eternally bound to the unmitigatable force of inertia: Time, revered and unchangeable, unescapable, will render all attacks beset upon it useless - it is the impregnable bastion that threads through every being. All live beneath the proverbial Wheel, a [[Cycle]] infinite and inevitable - in order for any event to begin, it must be preceded by an end, which followed the beginning prior.  
 As Life has its beginning, it arises from material and from soul. The former, a sum of inherited, derivative parts, the gifts of those before it. Soul, similarly, derives itself elsewhere, but conversely, no longer retains the identity it had before. The material and the soul intertwine, forming Life: an innate spark of energy that will require other energies to survive. The soul cannot remain in a body unfed, nor can a body without soul continue to invoke its will upon the world.  

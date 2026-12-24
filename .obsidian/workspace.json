@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publish/World Lore/Science and Arcana/Purified Mana.md",
+                "file": "publish/World Lore/Sapient Species/Eschatorum.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Purified Mana"
+              "title": "Eschatorum"
             }
           }
         ]
@@ -254,8 +254,11 @@
   },
   "active": "65043dd939aacf32",
   "lastOpenFiles": [
-    "publish/World Lore/Sapient Species/Corpus.md",
+    "publish/World Lore/Sapient Species/Shameful Harvest.md",
+    "publish/World Lore/Sapient Species/Eschatorum.md",
+    "publish/World Lore/Sapient Species/Zar Krinn.md",
     "publish/World Lore/Science and Arcana/Purified Mana.md",
+    "publish/World Lore/Sapient Species/Corpus.md",
     "publish/World Lore/Science and Arcana",
     "publish/World Lore/Sapient Species/Pelagopian.md",
     "publish/World Lore/Cultural/Religion/Cycle.md",
@@ -265,7 +268,6 @@
     "publish/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
     "publish/World Lore/Historical Cast/Eroth Gaur.md",
     "publish/World Lore/Cultural/Religion/Religion Summary.md",
-    "publish/World Lore/Sapient Species/Zar Krinn.md",
     "publish/World Lore/Cultural/Religion/Nal'Guz.md",
     "publish/World Lore/Regional/Territories/Pelagopia.md",
     "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
@@ -303,7 +305,6 @@
     "publish/Character Lore/Ganadie/Ganadie Lazo.md",
     "publish/World Lore/Sapient Species/Sami.md",
     "20261219.md",
-    "publish/World Lore/Historical Cast/Eroth Gaur and the Azgon Crown.md",
     "Character Lore/Jolan/Jolan Character Board.canvas",
     "Character Lore/Ganadie/Ganadie Character Board.canvas"
   ]

@@ -4,67 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "7af05a7be433c6b3",
+        "id": "08be6f7a566e313d",
         "type": "tabs",
         "children": [
           {
-            "id": "65043dd939aacf32",
+            "id": "ec84926f76f6ee9e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "publish/World Lore/Science and Arcana/Gateway.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Gateway"
-            }
-          },
-          {
-            "id": "131705498fbd947a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "publish/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "THE CONTINENTAL WORLD OF HEMIPHION"
-            }
-          },
-          {
-            "id": "84111691f9902401",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "publish/World Lore/Historical Cast/Eroth Gaur and the Azgon Crown.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Eroth Gaur and the Azgon Crown"
-            }
-          },
-          {
-            "id": "120e3ec671f5442e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "publish/World Lore/Cultural/Religion/Nal'Guz.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Nal'Guz"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -126,7 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 295.5
+    "width": 234.5
   },
   "right": {
     "id": "f99c05b45200cca1",
@@ -217,7 +170,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Database - Sleeping Soldiers.base",
+                "file": "Pasted image 20261219173620.png",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -247,27 +200,17 @@
             }
           },
           {
-            "id": "ac2a646e066a4480",
-            "type": "leaf",
-            "state": {
-              "type": "timer-view",
-              "state": {},
-              "icon": "timer",
-              "title": "Timer"
-            }
-          },
-          {
-            "id": "b4c6ae447f1ecec2",
+            "id": "cf6cb4acf4d8e112",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publish/World Lore/Cultural/Religion/Finalism.md",
+                "file": "publish/Character Lore/Aliyah/Aliyah Cheikh.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Finalism"
+              "title": "Aliyah Cheikh"
             }
           }
         ],
@@ -275,7 +218,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 415.5
+    "width": 663.8999633789062
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -290,64 +233,60 @@
       "initiative-tracker:Initiative Tracker Encounter Builder": false,
       "templater-obsidian:Templater": false,
       "obsidian-git:Open Git source control": false,
-      "pomodoro-timer:Toggle timer panel": false,
-      "obsidian42-brat:BRAT": false,
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "120e3ec671f5442e",
+  "active": "59c29fcb8507008e",
   "lastOpenFiles": [
-    "publish/World Lore/Regional/City States/Zvelendein.md",
-    "publish/World Lore/Regional/City States/Rei-Kaltan.md",
-    "publish/World Lore/Cultural/Religion/Finalism.md",
-    "publish/World Lore/Cultural/Religion/Gaurist Transcendentalism.md",
-    "publish/World Lore/Cultural/Religion/Nal'Guz.md",
-    "Plasmoid.md",
-    "TIMELINE - CYCLES.md",
-    "publish/World Lore/Historical Cast/Eroth Gaur and the Azgon Crown.md",
-    "publish/World Lore/Cultural/Religion/Religion Summary.md",
-    "publish/World Lore/Cultural/Religion/Roclagh Tradition.md",
-    "publish/World Lore/Cultural/Religion/White Circle.md",
-    "publish/World Lore/Historical Cast/Nera Regaliz.md",
+    "publish/World Lore/Regional/Territories/Pelagopia.md",
     "publish/World Lore/Regional/Nations/The Hylican Court.md",
     "publish/World Lore/Regional/Nations/Orai.md",
+    "publish/World Lore/Regional/Continents/Keylwind.md",
     "publish/World Lore/Regional/Nations/Nefas.md",
-    "publish/World Lore/Sapient Species/Corpus.md",
-    "publish/World Lore/Sapient Species/Sami.md",
-    "publish/World Lore/Sapient Species/Zar Krinn.md",
-    "publish/World Lore/Sapient Species/Zau Krinn.md",
-    "publish/World Lore/Science and Arcana/Cycle.md",
-    "publish/World Lore/Science and Arcana/Eschatorum.md",
-    "publish/World Lore/Science and Arcana/Purified Mana.md",
-    "publish/World Lore/Science and Arcana/Gateway.md",
-    "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
-    "publish/Character Lore/Aliyah/Aliyah Character Board.canvas",
-    "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
-    "publish/Character Lore/Jolan/Jolan Character Board.canvas",
-    "publish/Character Lore/Yukku/Yukku Character Board.canvas",
-    "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
-    "publish/World Lore/Regional/Territories/Pelagopia.md",
-    "publish/World Lore/Sapient Species/Pelagopian.md",
-    "Untitled",
-    "publish/World Lore/Historical Events",
-    "publish/World Lore/Science and Arcana",
-    "publish/World Lore/Cultural/Religion",
-    "publish/World Lore/Historical Cast",
-    "publish/World Lore/Cultural",
-    "publish/World Lore/Regional",
+    "publish/World Lore/Regional/Faction Strongholds/Archon, Confluence.md",
+    "publish/World Lore/Regional/City States/Zvelendein.md",
+    "publish/World Lore/Regional/City States/Rei-Kaltan.md",
     "publish/World Lore/Regional/Territories",
+    "publish/World Lore/Regional/Revaunt.md",
+    "publish/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
+    "publish/World Lore/Regional/Nations",
+    "publish/World Lore/Regional/Faction Strongholds",
     "publish/World Lore/Regional/Continents",
+    "publish/World Lore/Regional/City States",
+    "publish/World Lore/Regional",
+    "publish/World Lore/Historical Events/The Weeping.md",
+    "publish/World Lore/Historical Events/Shameful Harvest.md",
+    "publish/World Lore/Historical Events",
+    "publish/Character Lore/Aliyah/Aliyah Cheikh.md",
+    "publish/World Lore/Sapient Species/Corpus.md",
+    "publish/World Lore/Cultural/Religion/Gaurist Transcendentalism.md",
+    "publish/World Lore/Cultural/Religion/Roclagh Tradition.md",
+    "publish/World Lore/Cultural/Religion/White Circle.md",
+    "publish/World Lore/Historical Cast/Eroth Gaur and the Azgon Crown.md",
+    "publish/World Lore/Historical Cast/Nera Regaliz.md",
+    "publish/World Lore/Cultural/Religion/Finalism.md",
+    "publish/World Lore/Keylwind.md",
+    "publish/World Lore/Science and Arcana/Gateway.md",
+    "publish/World Lore/Science and Arcana/Purified Mana.md",
+    "publish/World Lore/Science and Arcana/Eschatorum.md",
+    "publish/World Lore/Science and Arcana/Cycle.md",
+    "publish/World Lore/Science and Arcana",
+    "publish/World Lore/Sapient Species/Zar Krinn.md",
     "publish/World Lore/Sapient Species",
-    "publish/Image bin/images 3.jpg",
-    "publish/Image bin/Pasted image 20261222125849.png",
-    "publish/Image bin/Stargazer1_B8C51A.webp",
-    "publish/Image bin/Pasted image 20261222125155.png",
+    "publish/World Lore/Historical Cast",
+    "publish/Image bin/vikingdrakt-velkledt-i-vikingetiden_008.jpg",
+    "publish/Image bin/ultron_wallpaper_6.webp",
+    "publish/Image bin/schoenwomen.jpg",
     "publish/Image bin/pavel-shut-254-2-final.jpg",
-    "publish/Image bin/Pasted image 20261222124457.png",
+    "publish/Image bin/malin3.jpeg",
+    "publish/Image bin/images 3.jpg",
     "publish/Image bin/images 2.jpg",
+    "publish/Image bin/hyeonsick-choi-aruana-sick-.jpg",
     "publish/Image bin/d5g358f-912240d1-66e4-4e42-adfc-04bfd81f8710.jpg",
-    "publish/Image bin/43370b7d9876da6331befef8b3290c50.jpg",
     "publish/Image bin/Ultron_avengers_2_(1).webp",
+    "publish/Character Lore/Yukku/Yukku Character Board.canvas",
+    "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
+    "publish/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "Character Lore/Jolan/Jolan Character Board.canvas",
     "Character Lore/Ganadie/Ganadie Character Board.canvas"
   ]

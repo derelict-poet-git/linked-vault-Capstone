@@ -1,0 +1,1 @@
+An artificial species created by [[Nera Regaliz]].   Corpi are bipedal androids chiefly created to provide a body for [[Purified Mana|purified mana]].

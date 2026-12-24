@@ -1,0 +1,1 @@
+Name for the day that Nefas betrayed the Krinn Collective, using a military force to round up Zar Krinn and imprison them in Nefas' [[Eschatorum|eschatorums]].   

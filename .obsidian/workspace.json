@@ -4,24 +4,67 @@
     "type": "split",
     "children": [
       {
-        "id": "ab36552a47261957",
+        "id": "7af05a7be433c6b3",
         "type": "tabs",
         "children": [
           {
-            "id": "cf6cb4acf4d8e112",
+            "id": "65043dd939aacf32",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publish/World Lore/Keylwind.md",
+                "file": "publish/World Lore/Science and Arcana/Gateway.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Keylwind"
+              "title": "Gateway"
+            }
+          },
+          {
+            "id": "131705498fbd947a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "publish/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "THE CONTINENTAL WORLD OF HEMIPHION"
+            }
+          },
+          {
+            "id": "84111691f9902401",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "publish/World Lore/Historical Cast/Eroth Gaur and the Azgon Crown.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Eroth Gaur and the Azgon Crown"
+            }
+          },
+          {
+            "id": "120e3ec671f5442e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "publish/World Lore/Cultural/Religion/Nal'Guz.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Nal'Guz"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -83,7 +126,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 234.5
+    "width": 295.5
   },
   "right": {
     "id": "f99c05b45200cca1",
@@ -174,7 +217,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Pasted image 20261219173620.png",
+                "file": "Database - Sleeping Soldiers.base",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -202,12 +245,37 @@
               "icon": "dices",
               "title": "Initiative Tracker"
             }
+          },
+          {
+            "id": "ac2a646e066a4480",
+            "type": "leaf",
+            "state": {
+              "type": "timer-view",
+              "state": {},
+              "icon": "timer",
+              "title": "Timer"
+            }
+          },
+          {
+            "id": "b4c6ae447f1ecec2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "publish/World Lore/Cultural/Religion/Finalism.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Finalism"
+            }
           }
-        ]
+        ],
+        "currentTab": 8
       }
     ],
     "direction": "horizontal",
-    "width": 477.5
+    "width": 415.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -222,58 +290,65 @@
       "initiative-tracker:Initiative Tracker Encounter Builder": false,
       "templater-obsidian:Templater": false,
       "obsidian-git:Open Git source control": false,
+      "pomodoro-timer:Toggle timer panel": false,
+      "obsidian42-brat:BRAT": false,
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "cf6cb4acf4d8e112",
+  "active": "120e3ec671f5442e",
   "lastOpenFiles": [
-    "publish/World Lore/Eroth Gaur and the Azgon Crown.md",
-    "publish/World Lore/THE CONTINENTAL WORLD OF HEMIPHION.md",
-    "publish/World Lore/White Circle.md",
-    "publish/Character Lore/Bronzehead/Bronzehead.md",
-    "Semester Goalsetting.md",
-    "publish/World Lore/Religion.md",
-    "publish/World Lore/Keylwind.md",
-    "Database - Sleeping Soldiers.base",
-    "README.md",
-    "Pasted image 20261219173620.png",
-    "Character Lore/MAIN CHARACTER ROSTER.md",
-    "remote vault/publish/accepted-markdown-metadata.md",
-    "remote vault/publish/publish-your-obsidian-notes-with-linked-blog-starter.md",
-    "remote vault/publish/update-publish-settings-github-actions.md",
-    "remote vault/publish/works-out-of-the-box-with-markdown-files.md",
-    "remote vault/publish/deploy-a-custom-linked-blog-starter.md",
-    "remote vault/publish/reinventing-the-wheel.md",
-    "file:C:/Users/docto/Downloads/SLEEPING SOLDIERS - Capstone.md",
-    "remote vault/publish/statically-generated.md",
-    "remote vault/publish/home.md",
-    "remote vault/publish/get-project-id-account-id-and-token-vercel.md",
-    "remote vault/publish/connect-obsidian-vault-with-github.md",
-    "remote vault/README.md",
-    "remote vault/publish/how-linked-blog-starter-works.md",
-    "remote vault/publish/attachments/clone-or-download-github.png",
-    "remote vault/publish/install-linked-blog-starter-locally.md",
-    "remote vault/publish/attachments/vercel-project-id.png",
-    "remote vault/publish/attachments/vercel-create-token.png",
-    "remote vault/publish/attachments/vercel-account-id.png",
-    "remote vault/publish/attachments/publish-dir-yml.png",
-    "remote vault/publish/attachments/how-linked-blog-starter-works.png",
-    "remote vault/publish/attachments/github-secrets-vercel.png",
-    "remote vault/publish/attachments/fork-linked-blog-starter-md.png",
-    "remote vault/publish/attachments/fn-website-demo.gif",
-    "remote vault/publish/linked-blog-starter-does-not-reinvent-wheel.md",
-    "remote vault/publish/attachments",
-    "remote vault/publish",
-    "remote vault",
+    "publish/World Lore/Regional/City States/Zvelendein.md",
+    "publish/World Lore/Regional/City States/Rei-Kaltan.md",
+    "publish/World Lore/Cultural/Religion/Finalism.md",
+    "publish/World Lore/Cultural/Religion/Gaurist Transcendentalism.md",
+    "publish/World Lore/Cultural/Religion/Nal'Guz.md",
+    "Plasmoid.md",
+    "TIMELINE - CYCLES.md",
+    "publish/World Lore/Historical Cast/Eroth Gaur and the Azgon Crown.md",
+    "publish/World Lore/Cultural/Religion/Religion Summary.md",
+    "publish/World Lore/Cultural/Religion/Roclagh Tradition.md",
+    "publish/World Lore/Cultural/Religion/White Circle.md",
+    "publish/World Lore/Historical Cast/Nera Regaliz.md",
+    "publish/World Lore/Regional/Nations/The Hylican Court.md",
+    "publish/World Lore/Regional/Nations/Orai.md",
+    "publish/World Lore/Regional/Nations/Nefas.md",
+    "publish/World Lore/Sapient Species/Corpus.md",
+    "publish/World Lore/Sapient Species/Sami.md",
+    "publish/World Lore/Sapient Species/Zar Krinn.md",
+    "publish/World Lore/Sapient Species/Zau Krinn.md",
+    "publish/World Lore/Science and Arcana/Cycle.md",
+    "publish/World Lore/Science and Arcana/Eschatorum.md",
+    "publish/World Lore/Science and Arcana/Purified Mana.md",
+    "publish/World Lore/Science and Arcana/Gateway.md",
+    "publish/Character Lore/Ganadie/Ganadie Character Board.canvas",
+    "publish/Character Lore/Aliyah/Aliyah Character Board.canvas",
+    "publish/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
+    "publish/Character Lore/Jolan/Jolan Character Board.canvas",
+    "publish/Character Lore/Yukku/Yukku Character Board.canvas",
+    "publish/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
+    "publish/World Lore/Regional/Territories/Pelagopia.md",
+    "publish/World Lore/Sapient Species/Pelagopian.md",
+    "Untitled",
+    "publish/World Lore/Historical Events",
+    "publish/World Lore/Science and Arcana",
+    "publish/World Lore/Cultural/Religion",
+    "publish/World Lore/Historical Cast",
+    "publish/World Lore/Cultural",
+    "publish/World Lore/Regional",
+    "publish/World Lore/Regional/Territories",
+    "publish/World Lore/Regional/Continents",
+    "publish/World Lore/Sapient Species",
+    "publish/Image bin/images 3.jpg",
+    "publish/Image bin/Pasted image 20261222125849.png",
+    "publish/Image bin/Stargazer1_B8C51A.webp",
+    "publish/Image bin/Pasted image 20261222125155.png",
+    "publish/Image bin/pavel-shut-254-2-final.jpg",
+    "publish/Image bin/Pasted image 20261222124457.png",
+    "publish/Image bin/images 2.jpg",
+    "publish/Image bin/d5g358f-912240d1-66e4-4e42-adfc-04bfd81f8710.jpg",
+    "publish/Image bin/43370b7d9876da6331befef8b3290c50.jpg",
+    "publish/Image bin/Ultron_avengers_2_(1).webp",
     "Character Lore/Jolan/Jolan Character Board.canvas",
-    "World Lore/Religion.md",
-    "World Lore/Pelagopia.md",
-    "Character Lore/Ganadie/Ganadie Character Board.canvas",
-    "World Lore/City States",
-    "World Lore/Nations",
-    "Character Lore/Aliyah",
-    "Character Lore/Bronzehead",
-    "Character Lore/Ganadie",
-    "Character Lore/Yukku"
+    "Character Lore/Ganadie/Ganadie Character Board.canvas"
   ]
 }

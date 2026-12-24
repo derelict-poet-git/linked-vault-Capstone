@@ -7,3 +7,9 @@ The Stars didn’t often speak to him, or any of the others.  Their hand would s
 Yukku watched a terrifying display of a disaster befalling his home, which evolved into a flood that chased the land down.   He saw the Stars shifting, being drawn in reverse to how his order would track as they kept the time of the cosmos.  
 
 Yariim lastly showed Yukku a guiding lodestone \- he must find a metallic man, whose uniform creation is defied by his isolation.
+
+Species: [[Pelagopian]]
+Age: 39
+From [[Pelagopia]]
+Values life and protection
+

@@ -1,0 +1,1 @@
+A weighty word that roughly translates to duty, sacrifice, and the will of many becoming one.   The core principles, life purpose, and measurement of success to the traditional Krinn folk.   [[Zar Krinn]] tend to be educated and informed on Nal'Guz, while the [[Zau Krinn]] are raised to be fully immersed in a life dedicated to the Collective through the tenets of Nal'Guz.

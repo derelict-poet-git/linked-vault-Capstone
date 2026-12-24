@@ -1,7 +1,8 @@
 ## Militant
 Nefassian Minuteman
-Nefassian Knight
-Nefassian 
+Nefassian Cheval
+Nefassian Operandi
+
 ## Wildlings
 
 ## Constructs

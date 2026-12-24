@@ -92,13 +92,13 @@
     "textFadeMultiplier": 0,
     "nodeSizeMultiplier": 1,
     "lineSizeMultiplier": 1,
-    "collapse-forces": false,
+    "collapse-forces": true,
     "centerStrength": 0.347512195121951,
     "repelStrength": 10,
     "linkStrength": 1,
     "linkDistance": 250,
-    "scale": 0.7132754626224249,
-    "close": false
+    "scale": 0.7132754626224221,
+    "close": true
   },
   "openInNewTab": false,
   "canonicalizePropertiesWithDataview": true,

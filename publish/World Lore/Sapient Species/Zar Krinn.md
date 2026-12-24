@@ -7,7 +7,7 @@ Nefas learned and mingled, especially the likes of [[Nera Regaliz]] - which led 
 
 Zau Krinn were a weaker subsect of Zar Krinn, their lower degree of mana capacity was what spared them of the [[Shameful Harvest]].
 
-After the [[Weeping]] the ThriKreen were on their own, founding their own society with the fragmented understanding they had of the Zar Krinn
+After the [[The Weeping]] the ThriKreen were on their own, founding their own society with the fragmented understanding they had of the Zar Krinn
 
 
 **ASCENDANT ZAR KRINN**

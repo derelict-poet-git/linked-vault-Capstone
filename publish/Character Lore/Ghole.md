@@ -1,0 +1,1 @@
+Gholes, sometimes called Gholefolk or Giantkin, are descendants of the northern inhabitants of [[Keylwind]], the [[Dargnir]].

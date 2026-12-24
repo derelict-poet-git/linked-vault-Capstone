@@ -1,0 +1,1 @@
+An amorphous mass of biological material, usually one or more cells with enough mana to be considered a lifeform.   Complex plasmoids range from oceanic eukaryota all the way to oozes and early ancestors to mimics.

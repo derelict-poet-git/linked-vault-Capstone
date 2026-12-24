@@ -4,9 +4,9 @@ Uncounted because the stars aware of them eventually bequeathed their mana (and 
 
 **Cycle 0**
 
- First counted [[Cycle]] by a primordial Star, [[Kausseripide]].  After eons of ignorance, it decided to start observing,  because tenuous signs of life were beginning to emerge and proliferate on a nearby planet.  The last time life was possible was hundreds of Cycles ago.
+ First counted [[Cycle]] by a primordial [[Star]], [[Kausseripide]].  After eons of ignorance, it decided to start observing,  because tenuous signs of life were beginning to emerge and proliferate on a nearby planet.  The last time life was possible was hundreds of Cycles ago.
 
-0.10145 Amoebic plasmoids are the first creatures with some degree of intelligence
+0.10145 Amoebic [[Plasmoid|plasmoids]] are the first creatures with some degree of intelligence
 
 0.15607 CE (Cycle Ends)
 

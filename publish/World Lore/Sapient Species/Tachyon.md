@@ -1,0 +1,1 @@
+Tachyon peoples have average lifespans, but possess an ancient relationship with [[Kalash]] that allows them to pass memories on to 

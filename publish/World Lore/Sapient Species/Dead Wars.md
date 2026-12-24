@@ -1,0 +1,1 @@
+Wars of unprecedented devastation led by [[Eroth Gaur and the Azgon Crown|Eroth Gaur]] and his countless armies of undead.  The Dead Wars toppled kingdoms, influenced the [[Cycle]], and predictably chopped the world population of animals, sapients

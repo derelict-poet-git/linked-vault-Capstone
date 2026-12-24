@@ -1,0 +1,1 @@
+A Star that has greatly influenced the trajectory of Cycle 11, conferring blessings to save the lives of predominant sapients threatened by the [[Dead Wars]]

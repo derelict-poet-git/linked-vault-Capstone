@@ -57,7 +57,10 @@
               "state": {
                 "file": "Enemy Roster.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Enemy Roster"

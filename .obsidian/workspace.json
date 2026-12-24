@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publish/World Lore/Cultural/Religion/Nal'Guz.md",
+                "file": "Enemy Roster.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Nal'Guz"
+              "title": "Enemy Roster"
             }
           }
         ],
@@ -297,6 +297,7 @@
   },
   "active": "120e3ec671f5442e",
   "lastOpenFiles": [
+    "publish/World Lore/Cultural/Religion/Nal'Guz.md",
     "publish/World Lore/TIMELINE - CYCLES.md",
     "publish/World Lore/Sapient Species/Plasmoid.md",
     "Enemy Roster.md",
@@ -304,7 +305,6 @@
     "publish/World Lore/Regional/City States/Rei-Kaltan.md",
     "publish/World Lore/Cultural/Religion/Finalism.md",
     "publish/World Lore/Cultural/Religion/Gaurist Transcendentalism.md",
-    "publish/World Lore/Cultural/Religion/Nal'Guz.md",
     "Plasmoid.md",
     "TIMELINE - CYCLES.md",
     "publish/World Lore/Historical Cast/Eroth Gaur and the Azgon Crown.md",

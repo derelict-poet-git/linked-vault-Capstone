@@ -57,7 +57,10 @@
               "state": {
                 "file": "publish/World Lore/Cultural/Religion/Nal'Guz.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Nal'Guz"

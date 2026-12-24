@@ -6,4 +6,3 @@ Nearby guardsmen and operators were shouting about a mistake, a bad command, and
 
 This nameless one is eventually dubbed Bronzehead by Jolan, recalling ancient tales of the early and primitive wars using bronze.  Wars fought with more brawn than brain, where grace and honor had barely begun to form.
 
-What if titanium im losing it

@@ -5,3 +5,8 @@ Four months into travel, after seeing the gorgeous gardens of Rei-Kaltan, the ve
 His timid and weak disposition spared him, but not without being robbed of his possessions.  He was left stranded near Hylia, where he encountered another traveler making haste towards the East.   Her pity may have been all that brought him into her company, as the both trek onward.  Jolan has vowed, on behalf of his friends, to record all that transpires.  This history cannot be forgotten, or others like himself may fall unsuspecting of this fate. 
 
 [[Jolan Character Board.canvas]]
+
+Species: [[Ghole]]
+Age: 19
+From [[Brunsicar]]
+Values art and expression

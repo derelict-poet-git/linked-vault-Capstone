@@ -4,3 +4,8 @@ Barely able to survive in the oppressing, isolating heat of the desert, Aliyah w
 
 Atop a mesa overlooking the Hylican camps and complexes, Aliyah held the banner worn by the officer who had led the fatal assault that destroyed her.   She would claim more of these.  She would find those responsible, higher in the chain of command.  She would make certain that this banner would one day go extinct.
 
+[[Aliyah Character Board.canvas]]
+
+Species: [[Sami]]
+Age: 31
+From [[Hylia]]

@@ -1,0 +1,5 @@
+- Pulsar - incredibly dense neutron star 
+- Time and rhythm. 
+- Ambryn Magnus Zorastra’s lover? Partner? Other half?
+- Orulean moves faster when more antimana is accumulated, serving as the ticking clock of each Cycle
+- When Orulean becomes fast enough to be a solid light, there are only days left before Ambryn Magnus Zorastra goes hypernova.

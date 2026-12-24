@@ -1,1 +1,0 @@
-Also known as giants, collossals, or the mountain dwellers from ages past.   Dargnir roamed the early world, during a time that the atmosphere and latent magical energy sustained much larger bodies.  Dargnir are considered precursors to both the [[Ghole]] and [[Sami]] people, the former continuing to settle upon the last known territories of the Dargnir settlements.

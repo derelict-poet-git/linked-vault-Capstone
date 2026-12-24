@@ -1,0 +1,4 @@
+- this planet’s sun
+- white, near blue near yellow
+- Patron of the desertfolk and landworkers
+- Turns away towards the second half of every cycle, ushering in longer and colder winters

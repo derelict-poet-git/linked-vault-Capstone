@@ -1,0 +1,2 @@
+- largest and brightest of the stars, begins and ends every Cycle
+- blue supergiant

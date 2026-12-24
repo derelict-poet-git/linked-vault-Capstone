@@ -1,0 +1,4 @@
+- Ascended deity, hates docile sapient civilizations
+- created the dragons, and all subspecies to create an anti-society
+- infused MOTHER to be deity over them
+- red hypergiant

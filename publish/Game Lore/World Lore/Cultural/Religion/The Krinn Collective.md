@@ -1,0 +1,1 @@
+A harmonious society of [[Zar Krinn]] and [[Zau Krinn]] folk, whose lives aim to support the needs and wills of the Collective first and foremost.  Personal freedoms and ambitions are scarce, and often discouraged. The Collective is notable for its proliferation, sturdy tolerance of extreme environments, and isolationism from other societies.

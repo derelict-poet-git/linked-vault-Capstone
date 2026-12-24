@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "ed23bc2ee39977e9",
+        "id": "6a9f4d47537c84f7",
         "type": "tabs",
         "children": [
           {
-            "id": "c9433dfe52997c08",
+            "id": "655698d804f57983",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Vaeo.md",
+                "file": "publish/Game Lore/Character Lore/MAIN CHARACTER ROSTER.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Vaeo"
-            }
-          },
-          {
-            "id": "6ced44105da4d00c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Star.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Star"
+              "title": "MAIN CHARACTER ROSTER"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -229,17 +214,13 @@
             }
           },
           {
-            "id": "17ea6b0fb402afe8",
+            "id": "6ced44105da4d00c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "publish/Game Lore/Character Lore/Yukku/Zikastronomy.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Zikastronomy"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ],
@@ -267,10 +248,15 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "17ea6b0fb402afe8",
+  "active": "655698d804f57983",
   "lastOpenFiles": [
-    "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
+    "publish/Game Lore/World Lore/Sapient Species/Tachyon.md",
+    "publish/Game Lore/Character Lore/MAIN CHARACTER ROSTER.md",
+    "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
+    "publish/Game Lore/World Lore/Cultural/Religion/The Krinn Collective.md",
     "publish/Game Lore/Character Lore/Yukku/Zikastronomy.md",
+    "publish/Game Lore/World Lore/Cultural/Religion/Nal'Guz.md",
+    "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
     "Star.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Vaeo.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Druidic Animism.md",
@@ -288,8 +274,6 @@
     "publish/Game Lore/World Lore/Sapient Species/Dargnir.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore",
     "publish/Game Lore/World Lore/Sapient Species/Ghole.md",
-    "publish/Game Lore/Character Lore/MAIN CHARACTER ROSTER.md",
-    "publish/Game Lore/World Lore/Sapient Species/Tachyon.md",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Lazo.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Finalism.md",
     "publish/Game Lore/Character Lore/Bronzehead/Bronzehead.md",
@@ -297,9 +281,6 @@
     "Saffyrnism/Saffronism.md",
     "Saffyrnism",
     "publish/Game Lore/World Lore/Regional/City States/Rei-Kaltan.md",
-    "publish/Game Lore/World Lore/Regional/Wastelander Reach.md",
-    "publish/Game Lore/World Lore/Historical Cast/Eroth Gaur and the Azgon Crown.md",
-    "publish/Game Lore/World Lore/Cultural/Religion/Nal'Guz.md",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",

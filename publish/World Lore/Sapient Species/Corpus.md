@@ -1,1 +1,1 @@
-An artificial species created by [[Nera Regaliz]]. 
+An artificial species created by [[Nera Regaliz]].   Corpi 

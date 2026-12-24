@@ -232,10 +232,14 @@
             "id": "17ea6b0fb402afe8",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "publish/Game Lore/Character Lore/Yukku/Zikastronomy.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Zikastronomy"
             }
           }
         ],
@@ -263,8 +267,10 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "6ced44105da4d00c",
+  "active": "17ea6b0fb402afe8",
   "lastOpenFiles": [
+    "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
+    "publish/Game Lore/Character Lore/Yukku/Zikastronomy.md",
     "Star.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Vaeo.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Druidic Animism.md",
@@ -287,7 +293,6 @@
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Lazo.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Finalism.md",
     "publish/Game Lore/Character Lore/Bronzehead/Bronzehead.md",
-    "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Saffyrnism & Saffronism.md",
     "Saffyrnism/Saffronism.md",
     "Saffyrnism",
@@ -295,7 +300,6 @@
     "publish/Game Lore/World Lore/Regional/Wastelander Reach.md",
     "publish/Game Lore/World Lore/Historical Cast/Eroth Gaur and the Azgon Crown.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Nal'Guz.md",
-    "publish/Game Lore/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",

@@ -1,0 +1,1 @@
+A multi-faceted religion and scientific discipline that studies and worships [[Star|Stars]].   Zikastronomy originates from [[Pelagopia]].

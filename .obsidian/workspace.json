@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publish/Game Lore/World Lore/Science and Arcana/Cycle.md",
+                "file": "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Cycle.md",
                 "mode": "source",
                 "source": false
               },
@@ -238,7 +238,7 @@
             }
           }
         ],
-        "currentTab": 10
+        "currentTab": 9
       }
     ],
     "direction": "horizontal",
@@ -262,8 +262,10 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "b1a0cd3dda6977d7",
+  "active": "6ced44105da4d00c",
   "lastOpenFiles": [
+    "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Cycle.md",
+    "publish/Game Lore/World Lore/Science and Arcana/Artifice",
     "publish/Game Lore/World Lore/Regional/Nations/Nefas.md",
     "publish/Game Lore/World Lore/Regional/Continents/Keylwind.md",
     "publish/Game Lore/World Lore/Regional/City States/Zvelendein.md",
@@ -281,7 +283,7 @@
     "publish/Game Lore/World Lore/Cultural/Religion/The Krinn Collective.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Nal'Guz.md",
     "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
-    "Star.md",
+    "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Star.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Vaeo.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Druidic Animism.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Religion Summary.md",
@@ -292,7 +294,6 @@
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Ambryn Magnus Zorastra.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Kalash.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Orulean.md",
-    "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Sarnos.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore",
     "Saffyrnism",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
@@ -304,7 +305,6 @@
     "publish/Game Lore/World Lore/Science and Arcana",
     "publish/Game Lore/World Lore/Cultural/Religion",
     "publish/Game Lore/World Lore/Historical Cast",
-    "publish/Game Lore/World Lore/Cultural",
     "publish/Image bin/images 3.jpg",
     "publish/Image bin/Pasted image 20261222125849.png",
     "publish/Image bin/Stargazer1_B8C51A.webp",

@@ -1,0 +1,1 @@
+Born during the early Chirurgical days of Confluence, Eroth Gaur had access to worldly magic in its infancy.  Necromancy was not discovered by him, but he was able to learn it masterfully in a remarkably short time.   Gaur would go on to figure out how to use life to extend another's, and would sacrifice someone who loved 

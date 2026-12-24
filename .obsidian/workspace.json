@@ -8,13 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ec84926f76f6ee9e",
+            "id": "99e05c9d05e7fdf4",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Enemy Roster.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Enemy Roster"
             }
           }
         ]
@@ -108,7 +115,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pasted image 20261219173620.png",
+                "file": "Enemy Roster.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +134,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Pasted image 20261219173620.png",
+                "file": "Enemy Roster.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -170,7 +177,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Pasted image 20261219173620.png",
+                "file": "Enemy Roster.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -207,21 +214,26 @@
               "state": {
                 "file": "publish/Character Lore/Aliyah/Aliyah Cheikh.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Aliyah Cheikh"
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 663.8999633789062
+    "width": 417.5
   },
   "left-ribbon": {
     "hiddenItems": {
+      "pomodoro-timer:Toggle timer panel": false,
+      "obsidian42-brat:BRAT": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -236,10 +248,17 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "59c29fcb8507008e",
+  "active": "99e05c9d05e7fdf4",
   "lastOpenFiles": [
-    "publish/World Lore/Regional/Territories/Pelagopia.md",
+    "Enemy Roster.md",
+    "Semester Goalsetting.md",
+    "publish/Enemy Design",
+    "publish/Character Lore/Aliyah/Aliyah Cheikh.md",
+    "Database - Sleeping Soldiers.base",
     "publish/World Lore/Regional/Nations/The Hylican Court.md",
+    "publish/Character Lore/Aliyah/Hylican Court.md",
+    "publish/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
+    "publish/World Lore/Regional/Territories/Pelagopia.md",
     "publish/World Lore/Regional/Nations/Orai.md",
     "publish/World Lore/Regional/Continents/Keylwind.md",
     "publish/World Lore/Regional/Nations/Nefas.md",
@@ -248,7 +267,6 @@
     "publish/World Lore/Regional/City States/Rei-Kaltan.md",
     "publish/World Lore/Regional/Territories",
     "publish/World Lore/Regional/Revaunt.md",
-    "publish/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
     "publish/World Lore/Regional/Nations",
     "publish/World Lore/Regional/Faction Strongholds",
     "publish/World Lore/Regional/Continents",
@@ -257,7 +275,6 @@
     "publish/World Lore/Historical Events/The Weeping.md",
     "publish/World Lore/Historical Events/Shameful Harvest.md",
     "publish/World Lore/Historical Events",
-    "publish/Character Lore/Aliyah/Aliyah Cheikh.md",
     "publish/World Lore/Sapient Species/Corpus.md",
     "publish/World Lore/Cultural/Religion/Gaurist Transcendentalism.md",
     "publish/World Lore/Cultural/Religion/Roclagh Tradition.md",
@@ -268,12 +285,7 @@
     "publish/World Lore/Keylwind.md",
     "publish/World Lore/Science and Arcana/Gateway.md",
     "publish/World Lore/Science and Arcana/Purified Mana.md",
-    "publish/World Lore/Science and Arcana/Eschatorum.md",
-    "publish/World Lore/Science and Arcana/Cycle.md",
     "publish/World Lore/Science and Arcana",
-    "publish/World Lore/Sapient Species/Zar Krinn.md",
-    "publish/World Lore/Sapient Species",
-    "publish/World Lore/Historical Cast",
     "publish/Image bin/vikingdrakt-velkledt-i-vikingetiden_008.jpg",
     "publish/Image bin/ultron_wallpaper_6.webp",
     "publish/Image bin/schoenwomen.jpg",

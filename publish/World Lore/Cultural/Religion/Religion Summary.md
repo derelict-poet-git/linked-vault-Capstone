@@ -22,5 +22,5 @@ Rough draft outlines of world belief systems and institutions
 [[The White Circle]] (Druidic Animism)
 [[The Krinn Collective]] (Nal'Guz)
 [[Azgon Church]] (Gaurist Transcendentalism)
-[[Saffyrnism / Saffronism]] (Monodevotism)
+[[Saffyrnism Saffronism]](Monodevotism)
 

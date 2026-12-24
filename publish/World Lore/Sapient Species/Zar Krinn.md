@@ -1,3 +1,5 @@
+The Krinn peoples arose from one of the earliest periods of the world's formation, and as such, have evolved into many different diaspora.   The prevailing notion of the Krinn elders, namely of the [[Hylican Court]], is that the Krinn were sculpted into shape by [[Khal, the Tunneler]].
+
 **The Collective**
 The superclutch of Zar-Krinn peoples - a hivemind made whole by their consumption of the dead and the adaptations to their low mana environment (hylic wastes) 
 

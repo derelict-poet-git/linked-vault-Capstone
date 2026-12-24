@@ -1,1 +1,1 @@
-A magical gate 
+A transport terminal of varying size, created for the sole purpose of teleporting mass amounts of people at frequent intervals.   

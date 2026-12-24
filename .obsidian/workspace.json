@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "The Weeping.md",
+                "file": "publish/World Lore/Cultural/Religion/Roclagh Tradition.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Weeping"
+              "title": "Roclagh Tradition"
             }
           }
         ],
@@ -281,7 +281,7 @@
     "publish/World Lore/Sapient Species/Corpus.md",
     "publish/World Lore/Science and Arcana",
     "publish/World Lore/Sapient Species/Pelagopian.md",
-    "publish/World Lore/Cultural/Religion/Cycle.md",
+    "publish/World Lore/Science and Arcana/Cycle.md",
     "publish/World Lore/Cultural/Religion/Finalism.md",
     "publish/World Lore/Cultural/Religion/Gaurist Transcendentalism.md",
     "publish/World Lore/Regional/Revaunt.md",

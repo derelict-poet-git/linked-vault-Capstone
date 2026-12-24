@@ -7,3 +7,8 @@ The most influential and historied souls had oceans of memory, and a succession 
 Ganadie, thrashed to and fro by every development, felt compelled to find the relic herself.  It cannot remain in Nefas, and she’s not going to let this chance for power slip through her grasp.
 
 [[Ganadie Character Board.canvas]]
+
+Species: [[Tachyon]]
+Age: 24  
+From Orai  
+Values knowledge

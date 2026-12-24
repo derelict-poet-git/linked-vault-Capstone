@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publish/Game Lore/Character Lore/Yukku/Zikastronomy.md",
+                "file": "publish/Game Lore/World Lore/Science and Arcana/Cycle.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Zikastronomy"
+              "title": "Cycle"
             }
           }
         ]
@@ -264,8 +264,12 @@
   },
   "active": "b1a0cd3dda6977d7",
   "lastOpenFiles": [
-    "publish/Game Lore/World Lore/Regional/Nations/Orai.md",
+    "publish/Game Lore/World Lore/Regional/Nations/Nefas.md",
+    "publish/Game Lore/World Lore/Regional/Continents/Keylwind.md",
+    "publish/Game Lore/World Lore/Regional/City States/Zvelendein.md",
+    "publish/Game Lore/Character Lore/Yukku/Zikastronomy.md",
     "publish/Game Lore/World Lore/Regional/Continents/Hylia.md",
+    "publish/Game Lore/World Lore/Regional/Nations/Orai.md",
     "publish/Game Lore/World Lore/Regional/Wastelander Reach.md",
     "publish/Game Lore/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
@@ -275,7 +279,6 @@
     "publish/Game Lore/Character Lore/Bronzehead/Bronzehead.md",
     "publish/Game Lore/World Lore/Sapient Species/Tachyon.md",
     "publish/Game Lore/World Lore/Cultural/Religion/The Krinn Collective.md",
-    "publish/Game Lore/Character Lore/Yukku/Zikastronomy.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Nal'Guz.md",
     "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
     "Star.md",
@@ -290,9 +293,6 @@
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Kalash.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Orulean.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Sarnos.md",
-    "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Kausseripide.md",
-    "publish/Game Lore/World Lore/TIMELINE - CYCLES.md",
-    "publish/Game Lore/World Lore/Sapient Species/Dargnir.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore",
     "Saffyrnism",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",

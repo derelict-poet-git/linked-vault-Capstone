@@ -4,7 +4,7 @@ Uncounted because the stars aware of them eventually bequeathed their mana (and 
 
 **Cycle 0**
 
- First counted Cycle by a primordial Star, Kausseripide.  After eons of ignorance, it decided to start observing,  because tenuous signs of life were beginning to emerge and proliferate on a nearby planet.  The last time life was possible was hundreds of Cycles ago.
+ First counted [[Cycle]] by a primordial Star, [[Kausseripide]].  After eons of ignorance, it decided to start observing,  because tenuous signs of life were beginning to emerge and proliferate on a nearby planet.  The last time life was possible was hundreds of Cycles ago.
 
 0.10145 Amoebic plasmoids are the first creatures with some degree of intelligence
 
@@ -16,7 +16,7 @@ Uncounted because the stars aware of them eventually bequeathed their mana (and 
 
 1.0 Kausseripide forms alongside the other stars, nearly instantaneously.  Revolution zero is counted.
 
-1.1406 Life develops at an accelerated pace due to cellular mana learning how to adapt
+1.1406 Life develops at an accelerated pace due to cellular mana learning how to adapt faster.  Kausseripide's observation and attentive memories were beginning to influence the adaptation of mana on the planet.
 
 1.1920 Proto-hominids emerge naturally - Proteans are among the first spoken-language intelligence humans, remarkably hairy, tough, and smart.
 
@@ -78,13 +78,15 @@ Highlights: 
 
   
 
-**Cycle 11**
+**Cycle 11**  - CURRENT CYCLE
 
 11.1809 Magic-using sapients establish a center for primitive mending and divinations, which they name Chirur.
 
 11.1813 Eroth Gaur attends Chirur as a student.
 
-11.1857 Gaur falls terminally ill, and after nearly a year, sacrifices his sister
+11.1857 Gaur falls terminally ill, and after nearly a year, sacrifices his sister who pledged her life for his.  He uses her soul to extend his life.
+
+11.1944 Gaur flees a mob accusing him of the deaths and disappearances of over 40 people.  Gaur flees south to the Wastelander Reach.
 
 11.2668 A necromancer begins attacking settlements on islands, its armies immune to the dangers of water.
 

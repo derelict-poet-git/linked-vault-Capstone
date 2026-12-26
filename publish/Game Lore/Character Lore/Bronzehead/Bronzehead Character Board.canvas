@@ -10,7 +10,9 @@
 		{"id":"63cbb0f9219363a4","type":"file","file":"publish/Image bin/images 2.jpg","x":-132,"y":40,"width":319,"height":400},
 		{"id":"391b8c9354fbc7e3","type":"file","file":"publish/Image bin/Pasted image 20261222124457.png","x":21,"y":-761,"width":307,"height":400},
 		{"id":"922f7b89ff4b812a","type":"file","file":"publish/Image bin/Ultron_avengers_2_(1).webp","x":-240,"y":-361,"width":287,"height":400},
-		{"id":"1e4abc4a6019af80","type":"file","file":"publish/Image bin/pavel-shut-254-2-final.jpg","x":47,"y":-360,"width":279,"height":399}
+		{"id":"1e4abc4a6019af80","type":"file","file":"publish/Image bin/pavel-shut-254-2-final.jpg","x":47,"y":-360,"width":279,"height":399},
+		{"id":"d63191ecd086040a","x":187,"y":40,"width":237,"height":400,"type":"file","file":"publish/Image bin/Pasted image 20261226130826.png"},
+		{"id":"7a3dcf32eab7dd53","x":218,"y":440,"width":176,"height":220,"type":"file","file":"publish/Image bin/Pasted image 20261226130842.png"}
 	],
 	"edges":[]
 }

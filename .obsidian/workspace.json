@@ -11,17 +11,14 @@
             "id": "959b5e63b2f180d6",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
-                "viewState": {
-                  "x": 224.60710579606757,
-                  "y": -30.355674028941337,
-                  "zoom": -0.4227085126317728
-                }
+                "file": "publish/Game Concepts/Enemy Design/Enemy Roster.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Aliyah Character Board"
+              "icon": "lucide-file",
+              "title": "Enemy Roster"
             }
           }
         ]
@@ -267,8 +264,8 @@
   },
   "active": "959b5e63b2f180d6",
   "lastOpenFiles": [
-    "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
+    "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Deity.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Monodevotism.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Religion Summary.md",

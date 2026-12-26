@@ -14,10 +14,11 @@
 		{"id":"875894fc40d9d3e8","type":"file","file":"publish/Image bin/341ae8f6bfce41c9cd67ec40b1a5ccd6.jpg","x":330,"y":360,"width":335,"height":515},
 		{"id":"9a60a80c36ff9338","type":"file","file":"publish/Image bin/74019610d22ceec34546f19836affc1b.jpg","x":327,"y":31,"width":220,"height":329},
 		{"id":"13588d587f1efcca","type":"file","file":"publish/Image bin/c885b0fbdc9ec8acaf793797da7257e9.jpg","x":547,"y":96,"width":160,"height":200},
-		{"id":"876f13f237d3f4af","type":"file","file":"publish/Image bin/Abom_combat_man.gif","x":707,"y":296,"width":160,"height":246},
 		{"id":"06d646db542988a2","type":"file","file":"publish/Image bin/vikingdrakt-velkledt-i-vikingetiden_008.jpg","x":-284,"y":819,"width":278,"height":379},
 		{"id":"72982197b83b1ca9","type":"file","file":"publish/Image bin/Pasted image 20261222095901.png","x":333,"y":875,"width":332,"height":400},
-		{"id":"129323593210a04e","type":"file","file":"publish/Image bin/Pasted image 20261222095924.png","x":667,"y":875,"width":400,"height":395}
+		{"id":"129323593210a04e","type":"file","file":"publish/Image bin/Pasted image 20261222095924.png","x":667,"y":875,"width":400,"height":395},
+		{"id":"876f13f237d3f4af","type":"file","file":"publish/Image bin/Abom_combat_man.gif","x":707,"y":140,"width":160,"height":246},
+		{"id":"a336e5c0bb6e9265","x":667,"y":418,"width":277,"height":400,"type":"file","file":"publish/Image bin/9ddc578d90366f77a66900d4a58bed31.jpg"}
 	],
 	"edges":[]
 }

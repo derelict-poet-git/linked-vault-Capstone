@@ -3,7 +3,9 @@
 		{"id":"5ab79c87d4036718","type":"file","file":"publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md","x":-820,"y":-763,"width":400,"height":840},
 		{"id":"a6189ad4a7c1ad44","type":"file","file":"publish/Image bin/schoenwomen.jpg","x":-420,"y":-763,"width":400,"height":298},
 		{"id":"c3339e7825ca357f","x":-420,"y":-465,"width":194,"height":129,"type":"file","file":"publish/Image bin/3aecf60ffb70abbf04cc9a851bc963e4.jpg"},
-		{"id":"746feb2412cd6523","x":-420,"y":-336,"width":194,"height":149,"type":"file","file":"publish/Image bin/54340ecb28195614bff3c7b5915799e1.jpg"}
+		{"id":"746feb2412cd6523","x":-420,"y":-336,"width":194,"height":149,"type":"file","file":"publish/Image bin/54340ecb28195614bff3c7b5915799e1.jpg"},
+		{"id":"564084d8e8baf483","x":-220,"y":-461,"width":180,"height":270,"type":"file","file":"publish/Image bin/c66e3d4c3d7694caf254bb2066113a2c.jpg"},
+		{"id":"7cd21dff0fd16619","x":-420,"y":-1163,"width":320,"height":400,"type":"file","file":"publish/Image bin/Character_Spot.jpg"}
 	],
 	"edges":[]
 }

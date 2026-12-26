@@ -1,6 +1,7 @@
 {
 	"nodes":[
-		{"id":"31396c0a2466e03e","x":-125,"y":-30,"width":250,"height":60,"type":"text","text":"OMNI "}
+		{"id":"31396c0a2466e03e","type":"text","text":"OMNI BOARD","x":-80,"y":-480,"width":153,"height":50},
+		{"id":"3cebd4a93d4f7545","x":-460,"y":-400,"width":400,"height":400,"type":"file","file":"publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas"}
 	],
 	"edges":[]
 }

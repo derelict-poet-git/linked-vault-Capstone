@@ -10,20 +10,18 @@ Let's play pretend that we're editing crazy shit at school.
 - World intro paragraph.  What is this place?    
   - Names of things  
   - Continents, cities, populations, species  
-  - Balance of power, recent history, current world issues  
+
 - Character boards for chars 1-3
 
-Week 2
+Week 2-3
 
-- Character boards for chars 4-5  
+- Character boards complete 
 - Enemy ideas roughly written about  
+  - Balance of power, recent history, current world issues  
+
+Week 4
 - World writing deep dive \- clear boundaries and sizes for map  
 - Inspo board for game UI style
-
-Week 3
-
-- Come back beginning of week 2
-
 
 
 

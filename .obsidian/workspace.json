@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "639200e6861295b6",
+        "id": "b7dfd485fbedbc70",
         "type": "tabs",
         "children": [
           {
-            "id": "0187f3d2b70495e2",
+            "id": "be95061a71a4c1d0",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "canvas",
+              "state": {
+                "file": "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
+                "viewState": {
+                  "x": -420,
+                  "y": -343,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Aliyah Character Board"
             }
           }
         ]
@@ -208,9 +215,19 @@
               "icon": "timer",
               "title": "Timer"
             }
+          },
+          {
+            "id": "0187f3d2b70495e2",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
           }
         ],
-        "currentTab": 8
+        "currentTab": 9
       }
     ],
     "direction": "horizontal",
@@ -234,8 +251,16 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "0187f3d2b70495e2",
+  "active": "be95061a71a4c1d0",
   "lastOpenFiles": [
+    "publish/Image bin/3aecf60ffb70abbf04cc9a851bc963e4.jpg",
+    "publish/Game Lore/Character Lore/Yukku/Yukku Character Board.canvas",
+    "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
+    "publish/Game Lore/Character Lore/Jolan/Jolan Character Board.canvas",
+    "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
+    "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
+    "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
+    "Semester Goalsetting.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Magical Leylines.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Cycle.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Mana.md",
@@ -244,7 +269,7 @@
     "publish/Game Lore/World Lore/Regional/Nations/Nefas.md",
     "publish/Game Lore/World Lore/Regional/Continents/Keylwind.md",
     "publish/Game Lore/World Lore/Regional/City States/Zvelendein.md",
-    "publish/Game Lore/Character Lore/Yukku/Zikastronomy.md",
+    "publish/Game Lore/World Lore/Cultural/Religion/Zikastronomy.md",
     "publish/Game Lore/World Lore/Regional/Continents/Hylia.md",
     "publish/Game Lore/World Lore/Regional/Nations/Orai.md",
     "publish/Game Lore/World Lore/Regional/Wastelander Reach.md",
@@ -257,22 +282,14 @@
     "publish/Game Lore/World Lore/Sapient Species/Tachyon.md",
     "publish/Game Lore/World Lore/Cultural/Religion/The Krinn Collective.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Nal'Guz.md",
-    "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Star.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Vaeo.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Druidic Animism.md",
-    "publish/Game Lore/World Lore/Cultural/Religion/Religion Summary.md",
-    "publish/Game Lore/World Lore/Sapient Species/Dead Wars.md",
     "publish/Game Lore",
     "publish/Game Concepts",
     "publish/Game Concepts/Enemy Design",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore",
     "Saffyrnism",
-    "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
-    "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
-    "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
-    "publish/Game Lore/Character Lore/Jolan/Jolan Character Board.canvas",
-    "publish/Game Lore/Character Lore/Yukku/Yukku Character Board.canvas",
     "publish/Game Lore/World Lore/Historical Events",
     "publish/Game Lore/World Lore/Science and Arcana",
     "publish/Game Lore/World Lore/Cultural/Religion",

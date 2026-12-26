@@ -1,0 +1,1 @@
+A deity is an ethereal creature that exists as a result of interfocused mana, which 

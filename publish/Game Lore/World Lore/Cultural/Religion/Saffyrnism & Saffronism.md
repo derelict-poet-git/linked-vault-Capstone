@@ -1,0 +1,1 @@
+Monodevotist worship of Saffyrn or Saffron, a deity known for its gifts manifesting in miraculous luck, discoveries, wealth, and transmutations of divine gold.   Saffyrn's gifts are incredibly costly, usually demanding host material to be consumed permanently, or temporary losses of function in exchange for smaller boons.

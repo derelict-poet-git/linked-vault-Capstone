@@ -6,17 +6,19 @@
 		{"id":"409bb2f96aace80e","type":"file","file":"publish/Image bin/Byzantine-1280x640.jpg","x":-120,"y":230,"width":400,"height":200},
 		{"id":"7bc2164b258306c0","type":"file","file":"publish/Image bin/Pasted image 20261222125155.png","x":-120,"y":430,"width":400,"height":220},
 		{"id":"daf73c4a9daf951a","type":"file","file":"publish/Image bin/images 3.jpg","x":-120,"y":650,"width":400,"height":331},
-		{"id":"73b5d3845a5e8240","x":280,"y":-380,"width":280,"height":498,"type":"file","file":"publish/Image bin/b36d7dae8806057abdba26c2ba44a66a.jpg"},
+		{"id":"73b5d3845a5e8240","type":"file","file":"publish/Image bin/b36d7dae8806057abdba26c2ba44a66a.jpg","x":280,"y":-380,"width":280,"height":498},
 		{"id":"4c4224073d2105fb","type":"file","file":"publish/Image bin/Stargazer1_B8C51A.webp","x":280,"y":746,"width":400,"height":287},
 		{"id":"2d1a6c4126849da6","type":"file","file":"publish/Image bin/Pasted image 20261222125849.png","x":280,"y":540,"width":400,"height":206},
-		{"id":"69f5a45d6fbe234b","x":280,"y":118,"width":225,"height":400,"type":"file","file":"publish/Image bin/07789b372562b4e60b5411d7ce2e0f3a.jpg"},
-		{"id":"ecffa2e5b9d28a4d","x":505,"y":118,"width":267,"height":400,"type":"file","file":"publish/Image bin/804f88d7026891baa825f5fa1098dbdb.jpg"},
-		{"id":"91f13dcf61cd64c9","x":860,"y":-331,"width":320,"height":400,"type":"file","file":"publish/Image bin/6c7ed8b7c6a76c0110a913426db99105.jpg"},
-		{"id":"da91e79f66d5eefb","x":560,"y":-331,"width":300,"height":400,"type":"file","file":"publish/Image bin/b238786a0fea6add8951e9864a9dc7b2.jpg"},
-		{"id":"8c7dc26e2e037f75","x":772,"y":118,"width":249,"height":400,"type":"file","file":"publish/Image bin/35b1166ca4f664b32169f00d0948c28d.jpg"},
-		{"id":"93c04fded1820708","x":680,"y":540,"width":267,"height":400,"type":"file","file":"publish/Image bin/7035d921bb95af1a9f71ccec828d6c96.jpg"},
-		{"id":"e7f5ddf7ffc24cb0","x":1040,"y":118,"width":320,"height":400,"type":"file","file":"publish/Image bin/a370543519d3dfd03ff7a4b73765116b.jpg"},
-		{"id":"409aac4ce3f3d796","x":1040,"y":518,"width":320,"height":400,"type":"file","file":"publish/Image bin/1fdc640b98cd139be119b0b9d929e142.jpg"}
+		{"id":"69f5a45d6fbe234b","type":"file","file":"publish/Image bin/07789b372562b4e60b5411d7ce2e0f3a.jpg","x":280,"y":118,"width":225,"height":400},
+		{"id":"ecffa2e5b9d28a4d","type":"file","file":"publish/Image bin/804f88d7026891baa825f5fa1098dbdb.jpg","x":505,"y":118,"width":267,"height":400},
+		{"id":"91f13dcf61cd64c9","type":"file","file":"publish/Image bin/6c7ed8b7c6a76c0110a913426db99105.jpg","x":860,"y":-331,"width":320,"height":400},
+		{"id":"da91e79f66d5eefb","type":"file","file":"publish/Image bin/b238786a0fea6add8951e9864a9dc7b2.jpg","x":560,"y":-331,"width":300,"height":400},
+		{"id":"8c7dc26e2e037f75","type":"file","file":"publish/Image bin/35b1166ca4f664b32169f00d0948c28d.jpg","x":772,"y":118,"width":249,"height":400},
+		{"id":"93c04fded1820708","type":"file","file":"publish/Image bin/7035d921bb95af1a9f71ccec828d6c96.jpg","x":680,"y":540,"width":267,"height":400},
+		{"id":"e7f5ddf7ffc24cb0","type":"file","file":"publish/Image bin/a370543519d3dfd03ff7a4b73765116b.jpg","x":1040,"y":118,"width":320,"height":400},
+		{"id":"409aac4ce3f3d796","type":"file","file":"publish/Image bin/1fdc640b98cd139be119b0b9d929e142.jpg","x":1040,"y":518,"width":320,"height":400},
+		{"id":"68a03fa9311394ed","x":680,"y":940,"width":293,"height":400,"type":"file","file":"publish/Image bin/95e396a29a90242428c8b35452ecec94.jpg"},
+		{"id":"aad446ea146eb3d2","x":973,"y":940,"width":327,"height":400,"type":"file","file":"publish/Image bin/f2f21e9cff95e49a2b961b9a51e1f986.jpg"}
 	],
 	"edges":[]
 }

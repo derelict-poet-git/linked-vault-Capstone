@@ -18,7 +18,9 @@
 		{"id":"72982197b83b1ca9","type":"file","file":"publish/Image bin/Pasted image 20261222095901.png","x":333,"y":875,"width":332,"height":400},
 		{"id":"129323593210a04e","type":"file","file":"publish/Image bin/Pasted image 20261222095924.png","x":667,"y":875,"width":400,"height":395},
 		{"id":"876f13f237d3f4af","type":"file","file":"publish/Image bin/Abom_combat_man.gif","x":707,"y":140,"width":160,"height":246},
-		{"id":"a336e5c0bb6e9265","x":667,"y":418,"width":277,"height":400,"type":"file","file":"publish/Image bin/9ddc578d90366f77a66900d4a58bed31.jpg"}
+		{"id":"a336e5c0bb6e9265","type":"file","file":"publish/Image bin/9ddc578d90366f77a66900d4a58bed31.jpg","x":667,"y":418,"width":277,"height":400},
+		{"id":"64206d066649f1ff","x":920,"y":419,"width":239,"height":400,"type":"file","file":"publish/Image bin/13eb414e48db2d5de4eaf4860d9c0ae1.jpg"},
+		{"id":"a53aa39098579bf3","x":920,"y":19,"width":238,"height":400,"type":"file","file":"publish/Image bin/Pasted image 20261226130356.png"}
 	],
 	"edges":[]
 }

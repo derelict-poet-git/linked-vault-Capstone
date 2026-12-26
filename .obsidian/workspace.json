@@ -11,14 +11,17 @@
             "id": "959b5e63b2f180d6",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "publish/Game Lore/World Lore/Cultural/Religion/Deity.md",
-                "mode": "source",
-                "source": false
+                "file": "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
+                "viewState": {
+                  "x": 224.60710579606757,
+                  "y": -30.355674028941337,
+                  "zoom": -0.4227085126317728
+                }
               },
-              "icon": "lucide-file",
-              "title": "Deity"
+              "icon": "lucide-layout-dashboard",
+              "title": "Aliyah Character Board"
             }
           }
         ]
@@ -264,8 +267,10 @@
   },
   "active": "959b5e63b2f180d6",
   "lastOpenFiles": [
-    "publish/Game Lore/World Lore/Cultural/Religion/Monodevotism.md",
+    "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
+    "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "publish/Game Lore/World Lore/Cultural/Religion/Deity.md",
+    "publish/Game Lore/World Lore/Cultural/Religion/Monodevotism.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Religion Summary.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Saffyrnism & Saffronism.md",
     "publish/Game Lore/World Lore/Cultural/Religion/The Krinn Collective.md",
@@ -277,7 +282,6 @@
     "Semester Goalsetting.md",
     "Untitled.canvas",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
-    "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
     "publish/Game Lore/Character Lore/Jolan/Jolan Character Board.canvas",
@@ -306,8 +310,6 @@
     "publish/Game Lore/World Lore/Regional/Continents/Hylia.md",
     "publish/Game Lore/World Lore/Regional/Nations/Orai.md",
     "publish/Game Lore/World Lore/Regional/Wastelander Reach.md",
-    "publish/Game Lore/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
-    "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
     "publish/Game Lore",
     "publish/Game Concepts",
     "publish/Game Concepts/Enemy Design",

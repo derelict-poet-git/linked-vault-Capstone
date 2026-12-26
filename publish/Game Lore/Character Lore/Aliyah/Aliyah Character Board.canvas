@@ -18,7 +18,7 @@
 		{"id":"1527dd87f6022b5b","type":"file","file":"publish/Image bin/dd73cc8751bd07a6e34c1c848d69fc53.jpg","x":394,"y":-930,"width":263,"height":400},
 		{"id":"dc669239125d0a3d","type":"file","file":"publish/Image bin/721ac07f807e105c8e88818f4528f172.jpg","x":471,"y":-529,"width":312,"height":400},
 		{"id":"9868a7d963ced25b","type":"file","file":"publish/Image bin/ab37d4fe1e29f3ba9c25c0c2569ba6b8.jpg","x":127,"y":-129,"width":338,"height":400},
-		{"id":"bc12fd10a717f7cd","type":"file","file":"publish/Image bin/a076d3ea8d8a377cdf906349e557b530.jpg","x":471,"y":-129,"width":327,"height":400}
+		{"id":"bc12fd10a717f7cd","type":"file","file":"publish/Image bin/a076d3ea8d8a377cdf906349e557b530.jpg","x":-462,"y":140,"width":589,"height":720}
 	],
 	"edges":[]
 }

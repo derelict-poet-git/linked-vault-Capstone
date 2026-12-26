@@ -93,11 +93,11 @@
     "nodeSizeMultiplier": 1,
     "lineSizeMultiplier": 1,
     "collapse-forces": false,
-    "centerStrength": 0,
+    "centerStrength": 0.518713248970312,
     "repelStrength": 10,
     "linkStrength": 1,
     "linkDistance": 250,
-    "scale": 1.0026252637660058,
+    "scale": 0.3692465245171621,
     "close": true
   },
   "openInNewTab": false,

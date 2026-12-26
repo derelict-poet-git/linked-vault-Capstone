@@ -13,15 +13,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "publish/Game Lore/Character Lore/Jolan/Jolan Character Board.canvas",
+                "file": "publish/Game Lore/Character Lore/Yukku/Yukku Character Board.canvas",
                 "viewState": {
-                  "x": 183.5,
-                  "y": 459,
-                  "zoom": -0.5910296283714955
+                  "x": 70,
+                  "y": 300.5,
+                  "zoom": -0.18930367436104273
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Jolan Character Board"
+              "title": "Yukku Character Board"
             }
           }
         ]
@@ -253,6 +253,9 @@
   },
   "active": "be95061a71a4c1d0",
   "lastOpenFiles": [
+    "publish/Image bin/b36d7dae8806057abdba26c2ba44a66a.jpg",
+    "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
+    "publish/Game Lore/Character Lore/Jolan/Jolan Character Board.canvas",
     "publish/Image bin/9ddc578d90366f77a66900d4a58bed31.jpg",
     "publish/Image bin/This contains an image of_.url",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
@@ -260,19 +263,16 @@
     "publish/Image bin/2943048731717d91b1f1279665f0b424.jpg",
     "publish/Image bin/ff6de0a6c0a08b57d158b6d93d3ead1c.jpg",
     "publish/Image bin/3f69ad5885a9f262fe770533736ac1e4.jpg",
-    "publish/Game Lore/Character Lore/Jolan/Jolan Character Board.canvas",
     "publish/Game Lore/Character Lore/Jolan/Jolan of Brunsicar.md",
     "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Lazo.md",
     "publish/Game Lore/Character Lore/Yukku/Yukku Character Board.canvas",
-    "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "publish/Image bin/b7a54693053f95f8f9f6517a0715a88f.jpg",
     "publish/Image bin/images 4.jpg",
     "publish/Image bin/maul-5.png",
     "publish/Image bin/PRS404-NEW-1.jpg",
     "publish/Image bin/Character_Profile.jpg",
-    "publish/Image bin/Character_Spot.jpg",
     "Semester Goalsetting.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Magical Leylines.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Cycle.md",

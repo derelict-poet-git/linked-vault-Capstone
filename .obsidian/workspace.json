@@ -15,9 +15,9 @@
               "state": {
                 "file": "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
                 "viewState": {
-                  "x": -141,
-                  "y": -388.8125,
-                  "zoom": 0
+                  "x": -14.512608000054927,
+                  "y": -750.9428027418126,
+                  "zoom": -0.21868320683844059
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -251,8 +251,19 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "0187f3d2b70495e2",
+  "active": "be95061a71a4c1d0",
   "lastOpenFiles": [
+    "publish/Image bin/794e6f613e301ba31e88d0fed12711cf.jpg",
+    "publish/Image bin/2943048731717d91b1f1279665f0b424.jpg",
+    "publish/Image bin/ff6de0a6c0a08b57d158b6d93d3ead1c.jpg",
+    "publish/Image bin/3f69ad5885a9f262fe770533736ac1e4.jpg",
+    "publish/Game Lore/Character Lore/Jolan/Jolan Character Board.canvas",
+    "publish/Game Lore/Character Lore/Jolan/Jolan of Brunsicar.md",
+    "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
+    "publish/Game Lore/Character Lore/Ganadie/Ganadie Lazo.md",
+    "publish/Game Lore/Character Lore/Yukku/Yukku Character Board.canvas",
+    "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
+    "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "publish/Image bin/b7a54693053f95f8f9f6517a0715a88f.jpg",
     "publish/Image bin/images 4.jpg",
@@ -261,13 +272,6 @@
     "publish/Image bin/Character_Profile.jpg",
     "publish/Image bin/Character_Spot.jpg",
     "publish/Image bin/c66e3d4c3d7694caf254bb2066113a2c.jpg",
-    "publish/Image bin/54340ecb28195614bff3c7b5915799e1.jpg",
-    "publish/Image bin/3aecf60ffb70abbf04cc9a851bc963e4.jpg",
-    "publish/Game Lore/Character Lore/Yukku/Yukku Character Board.canvas",
-    "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
-    "publish/Game Lore/Character Lore/Jolan/Jolan Character Board.canvas",
-    "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
-    "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "Semester Goalsetting.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Magical Leylines.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Cycle.md",
@@ -283,9 +287,7 @@
     "publish/Game Lore/World Lore/Regional/Wastelander Reach.md",
     "publish/Game Lore/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
-    "publish/Game Lore/Character Lore/Jolan/Jolan of Brunsicar.md",
     "publish/Game Lore/Character Lore/MAIN CHARACTER ROSTER.md",
-    "publish/Game Lore/Character Lore/Ganadie/Ganadie Lazo.md",
     "publish/Game Lore/Character Lore/Bronzehead/Bronzehead.md",
     "publish/Game Lore/World Lore/Sapient Species/Tachyon.md",
     "publish/Game Lore/World Lore/Cultural/Religion/The Krinn Collective.md",
@@ -302,7 +304,6 @@
     "publish/Game Lore/World Lore/Science and Arcana",
     "publish/Game Lore/World Lore/Cultural/Religion",
     "publish/Game Lore/World Lore/Historical Cast",
-    "publish/Image bin/images 3.jpg",
     "Character Lore/Jolan/Jolan Character Board.canvas",
     "Character Lore/Ganadie/Ganadie Character Board.canvas"
   ]

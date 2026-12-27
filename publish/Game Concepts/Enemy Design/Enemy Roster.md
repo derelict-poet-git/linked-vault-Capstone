@@ -4,13 +4,14 @@ Nefassian Officer
 Nefassian Cheval
 Nefassian Operandi (Mech)
 
+Hylican Assassin
+Hylican Archer
 ## Wildlings
 Fungal Animist
 Savage Animist
+
 Lesser Snatcher
 Greater Snatcher
-Hylican Assassin
-
 ## Constructs
 Corpus Worker
 Corpus Soldier
@@ -24,7 +25,7 @@ Crystalline Ghost
 
 Infected Krinn
 Infected Nefassian
-
 Crystal Addict (mage)
+
 Overloading Corpus
 

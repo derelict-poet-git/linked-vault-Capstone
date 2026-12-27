@@ -11,13 +11,38 @@
             "id": "1a5bcb0092581dcf",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "canvas",
+              "state": {
+                "file": "publish/Game Concepts/Enemy Design/Enemy Art Process.canvas",
+                "viewState": {
+                  "x": -440,
+                  "y": -90,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Enemy Art Process"
+            }
+          },
+          {
+            "id": "0df6ad567df57430",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Worldmap Ideation.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": -93,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Worldmap Ideation"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -238,7 +263,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 932.5
+    "width": 651.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -257,10 +282,15 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "1a5bcb0092581dcf",
+  "active": "0df6ad567df57430",
   "lastOpenFiles": [
-    "publish/Game Concepts/Enemy Design/Enemy Roster.md",
+    "publish/Image bin/Untitled.jpg",
+    "publish/Image bin/xupnh55gf6l81.jpg",
+    "Worldmap Ideation.canvas",
     "publish/Game Concepts/Enemy Design/Enemy Art Process.canvas",
+    "Untitled.md",
+    "publish/Game Concepts/Enemy Design/Enemy Roster.md",
+    "Semester Goalsetting.md",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Deity.md",
@@ -273,7 +303,6 @@
     "publish/Game Lore/World Lore/Cultural/Religion/Nal'Guz.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Finalism.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Druidic Animism.md",
-    "Semester Goalsetting.md",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
@@ -288,7 +317,6 @@
     "publish/Image bin/Pasted image 20261226130842.png",
     "publish/Image bin/Pasted image 20261226130826.png",
     "publish/Image bin/da06206d9529afa9183b1ea499ec453c.jpg",
-    "publish/Image bin/7c907b5e19fde4e322b31857ecb841be.jpg",
     "publish/Image bin/This contains an image of_.url",
     "publish/Game Lore/Character Lore/Jolan/Jolan of Brunsicar.md",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Lazo.md",
@@ -301,7 +329,6 @@
     "publish/Game Lore/World Lore/Regional/Continents/Keylwind.md",
     "publish/Game Lore/World Lore/Regional/City States/Zvelendein.md",
     "publish/Game Lore/World Lore/Regional/Continents/Hylia.md",
-    "publish/Game Lore/World Lore/Regional/Nations/Orai.md",
     "publish/Game Lore",
     "publish/Game Concepts",
     "publish/Game Concepts/Enemy Design",

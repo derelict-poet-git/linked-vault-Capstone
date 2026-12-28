@@ -42,17 +42,14 @@
             "id": "397eb610b83bdb86",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Untitled.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": -32.3125,
-                  "zoom": 0
-                }
+                "file": "Chronomancy.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Untitled"
+              "icon": "lucide-file",
+              "title": "Chronomancy"
             }
           }
         ],
@@ -298,8 +295,8 @@
   },
   "active": "397eb610b83bdb86",
   "lastOpenFiles": [
-    "publish/Image bin/sanfilippo_aiden_capstonepitchpack.pdf",
     "Untitled.canvas",
+    "publish/Image bin/sanfilippo_aiden_capstonepitchpack.pdf",
     "Semester Goalsetting.md",
     "Untitled.base",
     "publish/Game Concepts/Enemy Design/Enemy Roster.md",
@@ -351,7 +348,6 @@
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore",
     "Saffyrnism",
     "publish/Game Lore/World Lore/Historical Events",
-    "publish/Game Lore/World Lore/Science and Arcana",
     "Character Lore/Jolan/Jolan Character Board.canvas",
     "Character Lore/Ganadie/Ganadie Character Board.canvas"
   ]

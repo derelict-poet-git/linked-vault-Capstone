@@ -25,3 +25,4 @@ Week 2-3
 Week 4
 - World writing deep dive \- clear boundaries and sizes for map  
 - Inspo board for game UI style
+- Adventure mission text copy, roughest of rough menus (i.e DD mission)

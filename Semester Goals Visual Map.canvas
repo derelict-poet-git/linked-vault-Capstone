@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"8dc3ffb43a540ef7","type":"file","file":"Semester Goalsetting.md","x":-780,"y":-660,"width":727,"height":740},
+		{"id":"859810bdde813aec","type":"file","file":"publish/Image bin/sanfilippo_aiden_capstonepitchpack.pdf","x":-53,"y":-660,"width":553,"height":900},
+		{"id":"256cc590d9efe58e","x":500,"y":-660,"width":515,"height":582,"type":"text","text":"Deliverables:\n- 5 Main Characters\n\t- UI portraits\n\t- Spot illustrations (stretch)\n\t- Comp sheets\n\t- Game rigs (1-3, 4+ stretch)\n- Game enemies\n\t- 2 fully developed enemies with 2-4 variations by str\n\t- 8 total designs for enemies, not fully developed\n\t- Comp sheets\n- World map art\n\t- A cohesive continental map\n\t\t- political boundaries\n\t\t- names indicated on [[THE CONTINENTAL WORLD OF HEMIPHION]]\n\t\t- \n\t\t-an adventure example design"}
+	],
+	"edges":[]
+}

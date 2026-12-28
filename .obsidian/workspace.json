@@ -28,32 +28,21 @@
             "id": "0df6ad567df57430",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Semester Goalsetting.md",
-                "mode": "source",
-                "source": false
+                "file": "Semester Goals Visual Map.canvas",
+                "viewState": {
+                  "x": 159.86075745116852,
+                  "y": -307.67017978921274,
+                  "zoom": -0.07068743617655616
+                }
               },
-              "icon": "lucide-file",
-              "title": "Semester Goalsetting"
-            }
-          },
-          {
-            "id": "397eb610b83bdb86",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "publish/Game Lore/Character Lore/Ganadie/Ganadie Lazo.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ganadie Lazo"
+              "icon": "lucide-layout-dashboard",
+              "title": "Semester Goals Visual Map"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -293,15 +282,16 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "397eb610b83bdb86",
+  "active": "0df6ad567df57430",
   "lastOpenFiles": [
-    "Chronomancy.md",
-    "Untitled.canvas",
-    "publish/Image bin/sanfilippo_aiden_capstonepitchpack.pdf",
     "Semester Goalsetting.md",
+    "publish/Game Lore/Character Lore/Ganadie/Ganadie Lazo.md",
+    "publish/Game Concepts/Enemy Design/Enemy Art Process.canvas",
+    "Chronomancy.md",
+    "Semester Goals Visual Map.canvas",
+    "publish/Image bin/sanfilippo_aiden_capstonepitchpack.pdf",
     "Untitled.base",
     "publish/Game Concepts/Enemy Design/Enemy Roster.md",
-    "publish/Game Concepts/Enemy Design/Enemy Art Process.canvas",
     "Worldmap Ideation.canvas",
     "publish/Image bin/DRG_MissionSelection.PNG.jpg",
     "publish/Image bin/Untitled.jpg",
@@ -333,7 +323,6 @@
     "publish/Image bin/Pasted image 20261226130842.png",
     "publish/Image bin/This contains an image of_.url",
     "publish/Game Lore/Character Lore/Jolan/Jolan of Brunsicar.md",
-    "publish/Game Lore/Character Lore/Ganadie/Ganadie Lazo.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Magical Leylines.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Cycle.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Mana.md",

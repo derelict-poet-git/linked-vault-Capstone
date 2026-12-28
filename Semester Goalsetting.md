@@ -17,7 +17,10 @@ Week 2-3
 
 - Character boards complete 
 - Enemy ideas roughly written about  
-  - Balance of power, recent history, current world issues  
+- Balance of power, recent history, current world issues  
+- UI rough layout
+- UI font options
+- UI color board
 
 Week 4
 - World writing deep dive \- clear boundaries and sizes for map  

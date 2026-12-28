@@ -1,8 +1,8 @@
 {
 	"nodes":[
-		{"id":"38a229cb353d4330","x":-380,"y":-200,"width":701,"height":660,"type":"file","file":"publish/Image bin/xupnh55gf6l81.jpg"},
-		{"id":"912465be323f57e1","x":-380,"y":-740,"width":961,"height":540,"type":"file","file":"publish/Image bin/Untitled.jpg"},
-		{"id":"0807ad962f7e218e","x":321,"y":-200,"width":400,"height":227,"type":"file","file":"publish/Image bin/DRG_MissionSelection.PNG.jpg"}
+		{"id":"38a229cb353d4330","type":"file","file":"publish/Image bin/xupnh55gf6l81.jpg","x":-380,"y":-200,"width":701,"height":660},
+		{"id":"912465be323f57e1","type":"file","file":"publish/Image bin/Untitled.jpg","x":-380,"y":-740,"width":961,"height":540},
+		{"id":"0807ad962f7e218e","type":"file","file":"publish/Image bin/DRG_MissionSelection.PNG.jpg","x":321,"y":-200,"width":400,"height":227}
 	],
 	"edges":[]
 }

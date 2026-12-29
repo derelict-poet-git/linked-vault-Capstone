@@ -4,45 +4,27 @@
     "type": "split",
     "children": [
       {
-        "id": "74ee2dc73493d316",
+        "id": "cdf6a9c784dade76",
         "type": "tabs",
         "children": [
           {
-            "id": "1a5bcb0092581dcf",
+            "id": "5666bc6d200585a1",
             "type": "leaf",
             "state": {
               "type": "canvas",
               "state": {
-                "file": "publish/Game Concepts/Enemy Design/Enemy Art Process.canvas",
+                "file": "publish/Game Concepts/Worldmap Ideation.canvas",
                 "viewState": {
-                  "x": -440,
-                  "y": -90,
-                  "zoom": 0
+                  "x": 170.5,
+                  "y": -140,
+                  "zoom": -0.8664763271626105
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Enemy Art Process"
-            }
-          },
-          {
-            "id": "0df6ad567df57430",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Semester Goals Visual Map.canvas",
-                "viewState": {
-                  "x": 143.48246565587306,
-                  "y": -298.42938546936904,
-                  "zoom": -0.07068743617655616
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Semester Goals Visual Map"
+              "title": "Worldmap Ideation"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -210,8 +192,8 @@
             "state": {
               "type": "CALENDARIUM",
               "state": {},
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
             }
           },
           {
@@ -220,8 +202,8 @@
             "state": {
               "type": "initiative-tracker-view",
               "state": {},
-              "icon": "dices",
-              "title": "Initiative Tracker"
+              "icon": "lucide-ghost",
+              "title": "initiative-tracker-view"
             }
           },
           {
@@ -230,8 +212,8 @@
             "state": {
               "type": "timer-view",
               "state": {},
-              "icon": "timer",
-              "title": "Timer"
+              "icon": "lucide-ghost",
+              "title": "timer-view"
             }
           },
           {
@@ -249,7 +231,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 668.5
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -260,29 +243,30 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
+      "calendarium:Open Calendarium": false,
       "initiative-tracker:Initiative Tracker Encounter Builder": false,
       "templater-obsidian:Templater": false,
       "obsidian-git:Open Git source control": false,
       "pomodoro-timer:Toggle timer panel": false,
-      "obsidian42-brat:BRAT": false,
-      "calendarium:Open Calendarium": false
+      "obsidian42-brat:BRAT": false
     }
   },
-  "active": "0df6ad567df57430",
+  "active": "5666bc6d200585a1",
   "lastOpenFiles": [
-    "Semester Goalsetting.md",
-    "publish/Game Lore/Character Lore/Ganadie/Ganadie Lazo.md",
     "publish/Game Concepts/Enemy Design/Enemy Art Process.canvas",
-    "Chronomancy.md",
+    "Untitled.md",
+    "publish/Game Concepts/Worldmap Ideation.canvas",
+    "Semester Goalsetting.md",
+    "Database - Sleeping Soldiers.base",
+    "publish/Game Lore/World Lore/Science and Arcana/Chronomancy.md",
     "Semester Goals Visual Map.canvas",
+    "publish/Game Lore/Character Lore/Ganadie/Ganadie Lazo.md",
     "publish/Image bin/sanfilippo_aiden_capstonepitchpack.pdf",
     "Untitled.base",
     "publish/Game Concepts/Enemy Design/Enemy Roster.md",
-    "Worldmap Ideation.canvas",
     "publish/Image bin/DRG_MissionSelection.PNG.jpg",
     "publish/Image bin/Untitled.jpg",
     "publish/Image bin/xupnh55gf6l81.jpg",
-    "Untitled.md",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Deity.md",
@@ -322,7 +306,6 @@
     "publish/Game Concepts/Enemy Design",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore",
     "Saffyrnism",
-    "publish/Game Lore/World Lore/Historical Events",
     "Character Lore/Jolan/Jolan Character Board.canvas",
     "Character Lore/Ganadie/Ganadie Character Board.canvas"
   ]

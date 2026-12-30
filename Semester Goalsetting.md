@@ -1,9 +1,4 @@
 Week 1 of Winter Break
-
-Oh yes. That synced perfectly.
-Let's play pretend that we're editing crazy shit at school. 
-
-
 - This document meta  planned  
 - Concept writeups  
   - Characters 1-5 backstories, descriptions, personality traits  

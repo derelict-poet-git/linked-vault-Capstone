@@ -7,7 +7,13 @@
 		{"id":"de8f88f0e8bd4562","x":20,"y":-215,"width":400,"height":225,"type":"file","file":"publish/Image bin/images 6.jpg"},
 		{"id":"92ea82e5f972427e","x":20,"y":10,"width":400,"height":225,"type":"file","file":"publish/Image bin/Untitled-1.jpg"},
 		{"id":"af5462c3e94d937d","x":20,"y":-440,"width":400,"height":225,"type":"file","file":"publish/Image bin/Untitled 2.jpg"},
-		{"id":"9e542a9eb63cecd9","x":20,"y":-664,"width":400,"height":224,"type":"file","file":"publish/Image bin/1296-1628044255-1462820052.webp"}
+		{"id":"9e542a9eb63cecd9","x":20,"y":-664,"width":400,"height":224,"type":"file","file":"publish/Image bin/1296-1628044255-1462820052.webp"},
+		{"id":"36f4274596191adc","x":-380,"y":-665,"width":400,"height":225,"type":"file","file":"publish/Image bin/Pasted image 20261230104603.png"},
+		{"id":"f86d7070c4760966","x":-140,"y":-740,"width":250,"height":60,"type":"text","text":"Full game inspo"},
+		{"id":"27d0d25652a9eaab","x":-380,"y":460,"width":400,"height":225,"type":"file","file":"publish/Image bin/DiscoElysium_Screen2.jpg"},
+		{"id":"1d9f3f46feec86f9","x":640,"y":-653,"width":400,"height":202,"type":"file","file":"publish/Image bin/Pasted image 20261230104901.png"},
+		{"id":"014cc7c69bbc4b85","x":640,"y":-451,"width":400,"height":189,"type":"file","file":"publish/Image bin/6ogw0ym68hub1.jpg"},
+		{"id":"73683c5897634a30","x":700,"y":-760,"width":250,"height":60,"type":"text","text":"Art snippet inspo"}
 	],
 	"edges":[]
 }

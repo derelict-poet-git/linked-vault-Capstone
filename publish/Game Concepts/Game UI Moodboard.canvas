@@ -18,7 +18,9 @@
 		{"id":"42b9314cf296bfc5","x":640,"y":-37,"width":400,"height":188,"type":"file","file":"publish/Image bin/e890b4118663901.608daaf0ea21c.png"},
 		{"id":"fc31530668c076b5","x":640,"y":151,"width":400,"height":187,"type":"file","file":"publish/Image bin/81a69c118663901.60bd0d853ea85.png"},
 		{"id":"38d2dcf36a65cd91","x":640,"y":338,"width":400,"height":187,"type":"file","file":"publish/Image bin/25f564118663901.60bd0d853b0e7.png"},
-		{"id":"4fd7327f2566840c","x":1040,"y":-37,"width":400,"height":225,"type":"file","file":"publish/Image bin/6c2718118663901.60901b241d3a8.png"}
+		{"id":"4fd7327f2566840c","x":1040,"y":-37,"width":400,"height":225,"type":"file","file":"publish/Image bin/6c2718118663901.60901b241d3a8.png"},
+		{"id":"113e1ec4eaa373fc","x":1040,"y":188,"width":400,"height":225,"type":"file","file":"publish/Image bin/225245118663901.60eb0349eea9f.png"},
+		{"id":"58e2b4ea1396df38","x":967,"y":-558,"width":473,"height":478,"type":"text","text":"UI Video notes (GREAT STARTING POINT!)\n\n- A good UI should never make things harder, on the contrary, it should make your intent as easy as possible\n- A UI's simplicity isn't as important as its *simplicity to use.*\n- Style often gets in the way of a good user experience.  Less is more when talking about UI/UX\n- "}
 	],
 	"edges":[]
 }

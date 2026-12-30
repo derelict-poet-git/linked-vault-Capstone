@@ -13,7 +13,12 @@
 		{"id":"27d0d25652a9eaab","x":-380,"y":460,"width":400,"height":225,"type":"file","file":"publish/Image bin/DiscoElysium_Screen2.jpg"},
 		{"id":"1d9f3f46feec86f9","x":640,"y":-653,"width":400,"height":202,"type":"file","file":"publish/Image bin/Pasted image 20261230104901.png"},
 		{"id":"014cc7c69bbc4b85","x":640,"y":-451,"width":400,"height":189,"type":"file","file":"publish/Image bin/6ogw0ym68hub1.jpg"},
-		{"id":"73683c5897634a30","x":700,"y":-760,"width":250,"height":60,"type":"text","text":"Art snippet inspo"}
+		{"id":"73683c5897634a30","x":700,"y":-760,"width":250,"height":60,"type":"text","text":"Art snippet inspo\n[cyberpunk UI styles](https://www.behance.net/gallery/118663901/Cyberpunk-2077User-Interface-%28Part-1%29)"},
+		{"id":"7bd56c1070b009db","x":640,"y":-262,"width":400,"height":225,"type":"file","file":"publish/Image bin/cyberpunk-2077-main-menu.png"},
+		{"id":"42b9314cf296bfc5","x":640,"y":-37,"width":400,"height":188,"type":"file","file":"publish/Image bin/e890b4118663901.608daaf0ea21c.png"},
+		{"id":"fc31530668c076b5","x":640,"y":151,"width":400,"height":187,"type":"file","file":"publish/Image bin/81a69c118663901.60bd0d853ea85.png"},
+		{"id":"38d2dcf36a65cd91","x":640,"y":338,"width":400,"height":187,"type":"file","file":"publish/Image bin/25f564118663901.60bd0d853b0e7.png"},
+		{"id":"4fd7327f2566840c","x":1040,"y":-37,"width":400,"height":225,"type":"file","file":"publish/Image bin/6c2718118663901.60901b241d3a8.png"}
 	],
 	"edges":[]
 }

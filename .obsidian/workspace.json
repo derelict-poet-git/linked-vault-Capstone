@@ -30,15 +30,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Semester Goals Visual Map.canvas",
+                "file": "publish/Game Concepts/Game UI Moodboard.canvas",
                 "viewState": {
-                  "x": -247.19825350097761,
-                  "y": -200.75920568015636,
-                  "zoom": -0.07068743617655616
+                  "x": 0,
+                  "y": -93,
+                  "zoom": 0
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Semester Goals Visual Map"
+              "title": "Game UI Moodboard"
             }
           }
         ],
@@ -249,7 +249,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 668.5
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -270,21 +270,30 @@
   },
   "active": "0df6ad567df57430",
   "lastOpenFiles": [
-    "publish/Game Lore/World Lore/Science and Arcana/Chronomancy.md",
+    "publish/Image bin/1296-1628044255-1462820052.webp",
+    "publish/Image bin/Untitled 2.jpg",
+    "publish/Image bin/Untitled-1.jpg",
+    "publish/Image bin/Untitled 1.jpg",
+    "publish/Image bin/images 6.jpg",
+    "publish/Image bin/images-1 1.jpg",
+    "publish/Image bin/images 5.jpg",
+    "publish/Image bin/Disco-Elysium05242021-082736-79410.jpg",
+    "publish/Image bin/Disco-Elysium05242021-082337-95433.jpg",
     "publish/Game Concepts/Worldmap Ideation.canvas",
+    "publish/Game Concepts/Game UI Moodboard.canvas",
+    "Untitled.md",
+    "Semester Goals Visual Map.canvas",
+    "publish/Game Lore/World Lore/Science and Arcana/Chronomancy.md",
     "Semester Goalsetting.md",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Lazo.md",
     "publish/Game Concepts/Enemy Design/Enemy Art Process.canvas",
     "Chronomancy.md",
-    "Semester Goals Visual Map.canvas",
     "publish/Image bin/sanfilippo_aiden_capstonepitchpack.pdf",
     "Untitled.base",
     "publish/Game Concepts/Enemy Design/Enemy Roster.md",
     "Worldmap Ideation.canvas",
     "publish/Image bin/DRG_MissionSelection.PNG.jpg",
     "publish/Image bin/Untitled.jpg",
-    "publish/Image bin/xupnh55gf6l81.jpg",
-    "Untitled.md",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Deity.md",
@@ -301,14 +310,7 @@
     "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
     "publish/Game Lore/Character Lore/Jolan/Jolan Character Board.canvas",
-    "publish/Image bin/a076d3ea8d8a377cdf906349e557b530.jpg",
-    "publish/Image bin/ab37d4fe1e29f3ba9c25c0c2569ba6b8.jpg",
-    "publish/Image bin/721ac07f807e105c8e88818f4528f172.jpg",
-    "publish/Image bin/dd73cc8751bd07a6e34c1c848d69fc53.jpg",
     "publish/Game Lore/Character Lore/Yukku/Yukku Character Board.canvas",
-    "publish/Image bin/f2f21e9cff95e49a2b961b9a51e1f986.jpg",
-    "publish/Image bin/95e396a29a90242428c8b35452ecec94.jpg",
-    "publish/Image bin/Pasted image 20261226130842.png",
     "publish/Image bin/This contains an image of_.url",
     "publish/Game Lore/Character Lore/Jolan/Jolan of Brunsicar.md",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Magical Leylines.md",
@@ -318,13 +320,11 @@
     "publish/Game Lore/World Lore/Regional/Nations/Nefas.md",
     "publish/Game Lore/World Lore/Regional/Continents/Keylwind.md",
     "publish/Game Lore/World Lore/Regional/City States/Zvelendein.md",
-    "publish/Game Lore/World Lore/Regional/Continents/Hylia.md",
     "publish/Game Lore",
     "publish/Game Concepts",
     "publish/Game Concepts/Enemy Design",
     "publish/Game Lore/World Lore/Science and Arcana/Star Lore",
     "Saffyrnism",
-    "publish/Game Lore/World Lore/Historical Events",
-    "Character Lore/Jolan/Jolan Character Board.canvas"
+    "publish/Game Lore/World Lore/Historical Events"
   ]
 }

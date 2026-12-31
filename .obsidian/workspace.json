@@ -28,17 +28,17 @@
             "id": "0df6ad567df57430",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "publish/Game Concepts/Game UI Moodboard.canvas",
-                "viewState": {
-                  "x": 573.2683164479004,
-                  "y": 52.24527989410947,
-                  "zoom": -1.1102230246251565e-16
-                }
+                "file": "Semester Goalsetting.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Game UI Moodboard"
+              "icon": "lucide-file",
+              "title": "Semester Goalsetting"
             }
           }
         ],
@@ -270,6 +270,7 @@
   },
   "active": "0df6ad567df57430",
   "lastOpenFiles": [
+    "publish/Game Concepts/Game UI Moodboard.canvas",
     "publish/Image bin/225245118663901.60eb0349eea9f.png",
     "publish/Image bin/6c2718118663901.60901b241d3a8.png",
     "publish/Image bin/25f564118663901.60bd0d853b0e7.png",
@@ -280,9 +281,7 @@
     "publish/Image bin/DiscoElysium_Screen2.jpg",
     "publish/Image bin/Pasted image 20261230104901.png",
     "publish/Image bin/Pasted image 20261230104603.png",
-    "publish/Image bin/1296-1628044255-1462820052.webp",
     "publish/Game Concepts/Worldmap Ideation.canvas",
-    "publish/Game Concepts/Game UI Moodboard.canvas",
     "Untitled.md",
     "Semester Goals Visual Map.canvas",
     "publish/Game Lore/World Lore/Science and Arcana/Chronomancy.md",

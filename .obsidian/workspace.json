@@ -15,8 +15,8 @@
               "state": {
                 "file": "publish/Game Concepts/Worldmap Ideation.canvas",
                 "viewState": {
-                  "x": 184.487893653463,
-                  "y": -107.51059342889373,
+                  "x": 100.24679308679971,
+                  "y": -86.79556869938638,
                   "zoom": -0.570412420546815
                 }
               },
@@ -36,7 +36,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
+                "file": "publish/Game Lore/World Lore/Regional/Territories/Pelagopia.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -44,7 +44,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Aliyah Cheikh"
+              "title": "Pelagopia"
             }
           }
         ]
@@ -105,8 +105,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -277,10 +276,12 @@
   },
   "active": "957e7167e0451d56",
   "lastOpenFiles": [
-    "publish/Game Lore/World Lore/Regional/Continents/Hylia.md",
     "publish/Game Lore/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
-    "publish/Game Lore/World Lore/Sapient Species/Corpus.md",
+    "publish/Game Lore/World Lore/Regional/Roiskald’s Suffering.md",
+    "publish/Game Lore/World Lore/Regional/Continents/Hylia.md",
+    "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
     "publish/Game Lore/World Lore/Regional/Continents/Hylica.md",
+    "publish/Game Lore/World Lore/Sapient Species/Corpus.md",
     "publish/Game Lore/World Lore/Regional/Continents/Keylwind.md",
     "publish/Game Lore/World Lore/Regional/Territories/Pelagopia.md",
     "publish/Game Concepts/Worldmap Ideation.canvas",
@@ -313,7 +314,6 @@
     "Untitled.base",
     "publish/Game Concepts/Enemy Design/Enemy Roster.md",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
-    "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Deity.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Monodevotism.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Religion Summary.md",
@@ -321,7 +321,6 @@
     "publish/Game Lore/World Lore/Cultural/Religion/The Krinn Collective.md",
     "publish/Game Lore/World Lore/Cultural/Religion/White Circle.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Zikastronomy.md",
-    "publish/Game Lore/World Lore/Cultural/Religion/Nal'Guz.md",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "publish/Game Lore/Character Lore/Jolan/Jolan Character Board.canvas",

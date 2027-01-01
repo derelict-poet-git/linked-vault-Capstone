@@ -1,10 +1,8 @@
 A series of comfortable and productive island villages dot the surface, boasting a large population of travelers and migrants many lacking desire for anything relatively efficient or substantial.  Pelagopia is run by the eponymous sealike folk who live within, throughout, and above the water.   Pelagopia is most importantly a source of oceanic agriculture, philosophy, astronomy, and healing.
 
-Eden-like island above the Maelstrom, a safe haven for novice seafarers who barely survived the storms.  
+Eden-like island above the [[Maelstrom]], a safe haven for novice seafarers who barely survived the storms.  
 
-Druidic site of pilgrimage - the nearby wildlife is extensive and diverse, an excellent place of study for Druids aspiring to become sea creatures
-
-Pelagopia is known for its temperamental seas, making it formidable to traverse and well guarded against threats.  The water is holy to Pelagopians and isn’t to be harnessed for power, despite Cairnfodder attempts to convince them to.  
+[[Druidic Animism|Druidic]] site of pilgrimage - the nearby wildlife is extensive and diverse, an excellent place of study for Druids aspiring to become sea creatures
 
 Pelagopia mainly farms and fishes for sustenance, trading its usual excess abroad for income.  It also has access to rare flux metals near volcanic vents, and some unique gemstones unavailable in other geography.   Pelagopia’s cultural export is its wisdom of stars and deific knowledge, teachings on the flow and nature of magic that disagrees with the conventions of Confluence.  
 

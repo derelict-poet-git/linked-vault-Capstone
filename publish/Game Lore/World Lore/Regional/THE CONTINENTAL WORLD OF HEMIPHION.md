@@ -26,6 +26,13 @@
 [[Kasbah Cheikh-Solof, Wastelander Reach]]  
 [[Roiskald’s Suffering]]
 
-**Continents**
+**Continents** 
 [[Keylwind]]
-[[Hylia]]
+[[Hylica]]
+[[Isthmad]]
+
+**Oceans**
+[[Maelstrom]]
+[[Lugobron]]
+[[Frigus]]
+[[The Rau]]

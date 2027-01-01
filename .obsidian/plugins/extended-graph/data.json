@@ -97,8 +97,8 @@
     "repelStrength": 13.5542350689898,
     "linkStrength": 0.839660820967431,
     "linkDistance": 250,
-    "scale": 0.3692465245171586,
-    "close": false
+    "scale": 0.7257747386024084,
+    "close": true
   },
   "openInNewTab": false,
   "canonicalizePropertiesWithDataview": true,

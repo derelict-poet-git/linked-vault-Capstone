@@ -1,1 +1,1 @@
-Devotion to one [[Deity]]. 
+Devotion to one [[Deity]].   Devotion to a Deity is based on belief, willpower, and awareness of communal energies.  Unbeknownst to most people, Deities are created from the [[Mana]] emanated by believers, and cease to exist without Mana devoted towards them in the form of memories, spirituality, and awareness.    Because of this, devoting all of one's Mana towards a particular Deity increases one's 'stake', and Deities often reflect this commitment by granting more generous contact to keep their devoted followers.

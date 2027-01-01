@@ -1,0 +1,3 @@
+Also known as vitamancy or life magic.  Necromancy directly affects the mana within a person's body, either from the subject themselves or from an outside spellcaster.   The nature of life and death and its relation to [[Mana]], as well as [[Antimana]], causes this to be a very volatile expression of magic.   Necromancy tends to trap Antimana from releasing, and can directly tap into the reserves of a creature's latent mana with the possibility of ignoring limitations that would otherwise kill or rend the body holding it.    
+
+Necromancy has a long history of positive and negative use, with an overwhelmingly desolate record following the rise of [[Eroth Gaur and the Azgon Crown|Eroth Gaur]] and the [[Dead Wars]].

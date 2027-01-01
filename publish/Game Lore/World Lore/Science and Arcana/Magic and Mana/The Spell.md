@@ -1,0 +1,3 @@
+A spell is composed of verbal, somatic, and material components.   Verbal components are a bodily function of utilizing the three mana systems.  Somatic components further refine mana system usage, and can rarely replace verbal incantation.  Material components harness additional sources of mana, whether residual or active.   
+
+With the proper combinations of mental intent, sensory attunement, projective mana-sequence bursts from the vocal system, and guiding foci for specific reagents, a desired magical effect occurs.

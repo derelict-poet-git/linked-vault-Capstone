@@ -36,7 +36,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "publish/Game Lore/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
+                "file": "publish/Game Lore/Character Lore/Aliyah/Aliyah Cheikh.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -44,7 +44,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "THE CONTINENTAL WORLD OF HEMIPHION"
+              "title": "Aliyah Cheikh"
             }
           }
         ]
@@ -81,7 +81,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "hylica",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -105,7 +105,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -276,8 +277,11 @@
   },
   "active": "957e7167e0451d56",
   "lastOpenFiles": [
-    "publish/Game Lore/World Lore/Regional/Continents/Keylwind.md",
+    "publish/Game Lore/World Lore/Regional/Continents/Hylia.md",
     "publish/Game Lore/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
+    "publish/Game Lore/World Lore/Sapient Species/Corpus.md",
+    "publish/Game Lore/World Lore/Regional/Continents/Hylica.md",
+    "publish/Game Lore/World Lore/Regional/Continents/Keylwind.md",
     "publish/Game Lore/World Lore/Regional/Territories/Pelagopia.md",
     "publish/Game Concepts/Worldmap Ideation.canvas",
     "publish/Game Lore/World Lore/Regional/Wastelander Reach.md",
@@ -318,11 +322,8 @@
     "publish/Game Lore/World Lore/Cultural/Religion/White Circle.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Zikastronomy.md",
     "publish/Game Lore/World Lore/Cultural/Religion/Nal'Guz.md",
-    "publish/Game Lore/World Lore/Cultural/Religion/Finalism.md",
-    "publish/Game Lore/World Lore/Cultural/Religion/Druidic Animism.md",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
-    "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
     "publish/Game Lore/Character Lore/Jolan/Jolan Character Board.canvas",
     "publish/Game Lore/Character Lore/Yukku/Yukku Character Board.canvas",
     "publish/Image bin/This contains an image of_.url",

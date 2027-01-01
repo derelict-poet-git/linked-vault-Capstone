@@ -1,0 +1,3 @@
+Emitted when [[Mana]] is released, which often correlates to magical expression, decay, and the effects of a changing environment.   The birth of most creatures gathers Antimana in the process, and as a result, most creatures are born with large reserves of Antimana, occupying space in the undeveloped [[Mana Systems]].   Antimana is emitted mainly due to the motion of Mana, and will slowly be replaced by latent Mana in the body over the course of a lifespan.  
+
+Certain magics, like [[Chronomancy]] and [[Necromancy]], create effects that drastically alter the movement of Antimana.

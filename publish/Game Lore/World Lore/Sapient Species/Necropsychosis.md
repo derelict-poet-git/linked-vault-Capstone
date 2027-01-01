@@ -1,0 +1,1 @@
+The predominant title for how a personality construct reacts to new, unfamiliar, and unnatural environments.   Necropsychosis is commonly associated with [[Undead]], [[Corpus|Corpi]], and [[Deific Possession and Exemplars]].  

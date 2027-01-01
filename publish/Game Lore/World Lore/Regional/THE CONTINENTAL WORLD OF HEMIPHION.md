@@ -20,7 +20,6 @@
 [[Ajeada]]
 [[Lynspir]]
 [[Pelagopia]]  
-[[Gouging Woods]]
 
 **Faction Strongholds**  
 [[Archon, Confluence]]  

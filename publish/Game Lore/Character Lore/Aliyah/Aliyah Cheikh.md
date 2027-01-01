@@ -8,4 +8,4 @@ Atop a mesa overlooking the Hylican camps and complexes, Aliyah held the banner 
 
 Species: [[Sami]]
 Age: 31
-From [[Hylia]]
+From [[Hylica]]

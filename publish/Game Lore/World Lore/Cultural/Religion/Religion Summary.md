@@ -8,7 +8,7 @@ Rough draft outlines of world belief systems and institutions
 [[True-God Worship]]
 
 **Societal**
-[[Deific Possession]]
+[[Deific Possession and Exemplars]]
 [[Druidic Animism]]
 [[Nal'Guz]]
 [[Elvinari Reincarnation]]

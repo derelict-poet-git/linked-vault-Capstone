@@ -1,0 +1,3 @@
+Folk known for their resolute statures, bold feats, and tight-knit communities.   The Krus are thought to have originated from the Eastern Hylican desert, where their sandy red or green pigmentation may have arisen from the rocks and diet of the environment.   The Krus are cousins to the Kletchan peoples, sometimes living in tandem despite some cultural differences.   Most Krue folk value family, honor, and fortitude.  
+
+Krus tend to have prominent, tusk-like teeth, adorn themselves in bone and ancestral symbolism, and often hone their bodies to their favored task.

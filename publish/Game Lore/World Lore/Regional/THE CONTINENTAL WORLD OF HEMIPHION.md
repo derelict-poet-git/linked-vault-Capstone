@@ -19,6 +19,7 @@
 [[Confluence]]  
 [[Ajeada]]
 [[Lynspir]]
+[[Vog Valley]]
 [[Pelagopia]]  
 
 **Faction Strongholds**  
@@ -30,6 +31,7 @@
 [[Keylwind]]
 [[Hylica]]
 [[Isthmad]]
+[[Reinarh]]
 
 **Oceans**
 [[Maelstrom]]

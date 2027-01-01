@@ -15,7 +15,7 @@
               "state": {
                 "file": "publish/Game Concepts/Game UI Moodboard.canvas",
                 "viewState": {
-                  "x": 806.5,
+                  "x": 1043.0164925575098,
                   "y": -427.5,
                   "zoom": -1.820569354797732
                 }
@@ -192,8 +192,8 @@
             "state": {
               "type": "CALENDARIUM",
               "state": {},
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
             }
           },
           {

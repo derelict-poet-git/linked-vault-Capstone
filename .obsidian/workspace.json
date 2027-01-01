@@ -192,8 +192,8 @@
             "state": {
               "type": "CALENDARIUM",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "CALENDARIUM"
+              "icon": "CALENDARIUM",
+              "title": "Calendarium"
             }
           },
           {

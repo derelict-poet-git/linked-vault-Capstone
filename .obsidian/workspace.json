@@ -11,10 +11,17 @@
             "id": "5666bc6d200585a1",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "canvas",
+              "state": {
+                "file": "publish/Game Concepts/Game UI Moodboard.canvas",
+                "viewState": {
+                  "x": 806.5,
+                  "y": -825.5917745620718,
+                  "zoom": -0.2757061002450893
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Game UI Moodboard"
             }
           }
         ]

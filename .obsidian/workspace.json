@@ -13,15 +13,38 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "publish/Game Concepts/Game UI Moodboard.canvas",
+                "file": "publish/Game Concepts/Worldmap Ideation.canvas",
                 "viewState": {
-                  "x": 1043.0164925575098,
-                  "y": -427.5,
-                  "zoom": -1.820569354797732
+                  "x": 184.487893653463,
+                  "y": -107.51059342889373,
+                  "zoom": -0.570412420546815
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Game UI Moodboard"
+              "title": "Worldmap Ideation"
+            }
+          }
+        ]
+      },
+      {
+        "id": "39622cc0a63410df",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "957e7167e0451d56",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "publish/Game Lore/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "THE CONTINENTAL WORLD OF HEMIPHION"
             }
           }
         ]
@@ -251,9 +274,12 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "5666bc6d200585a1",
+  "active": "957e7167e0451d56",
   "lastOpenFiles": [
     "publish/Game Concepts/Worldmap Ideation.canvas",
+    "publish/Game Lore/World Lore/Regional/Wastelander Reach.md",
+    "publish/Game Lore/World Lore/Regional/THE CONTINENTAL WORLD OF HEMIPHION.md",
+    "publish/Game Lore/World Lore/Regional/Revaunt.md",
     "publish/Game Concepts/Game UI Moodboard.canvas",
     "Database - Sleeping Soldiers.base",
     "Semester Goals Visual Map.canvas",
@@ -299,9 +325,6 @@
     "publish/Game Lore/Character Lore/Yukku/Yukku Character Board.canvas",
     "publish/Image bin/This contains an image of_.url",
     "publish/Game Lore/Character Lore/Jolan/Jolan of Brunsicar.md",
-    "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Magical Leylines.md",
-    "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Cycle.md",
-    "publish/Game Lore/World Lore/Science and Arcana/Star Lore/Mana.md",
     "publish/Game Lore/World Lore/Science and Arcana/Artifice",
     "publish/Game Lore",
     "publish/Game Concepts",

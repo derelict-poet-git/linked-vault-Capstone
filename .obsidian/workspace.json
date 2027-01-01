@@ -11,17 +11,17 @@
             "id": "5666bc6d200585a1",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
-                "viewState": {
-                  "x": -208,
-                  "y": -50.5,
-                  "zoom": -0.25154316209982847
-                }
+                "file": "publish/Game Lore/Character Lore/MAIN CHARACTER ROSTER.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Bronzehead Character Board"
+              "icon": "lucide-file",
+              "title": "MAIN CHARACTER ROSTER"
             }
           }
         ]
@@ -95,6 +95,7 @@
       {
         "id": "6875e0f8f1a9ec5e",
         "type": "tabs",
+        "dimension": 24.281609195402297,
         "children": [
           {
             "id": "94d0fcad64654c65",
@@ -191,9 +192,8 @@
             "type": "leaf",
             "state": {
               "type": "CALENDARIUM",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "CALENDARIUM"
+              "icon": "CALENDARIUM",
+              "title": "Calendarium"
             }
           },
           {
@@ -202,8 +202,8 @@
             "state": {
               "type": "initiative-tracker-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "initiative-tracker-view"
+              "icon": "dices",
+              "title": "Initiative Tracker"
             }
           },
           {
@@ -212,10 +212,18 @@
             "state": {
               "type": "timer-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "timer-view"
+              "icon": "timer",
+              "title": "Timer"
             }
-          },
+          }
+        ],
+        "currentTab": 8
+      },
+      {
+        "id": "4107121da0b3d500",
+        "type": "tabs",
+        "dimension": 75.7183908045977,
+        "children": [
           {
             "id": "0187f3d2b70495e2",
             "type": "leaf",
@@ -226,13 +234,11 @@
               "title": "Graph view"
             }
           }
-        ],
-        "currentTab": 9
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 1298.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -251,8 +257,10 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "5666bc6d200585a1",
+  "active": "ac2a646e066a4480",
   "lastOpenFiles": [
+    "publish/Game Lore/Character Lore/MAIN CHARACTER ROSTER.md",
+    "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "publish/Game Lore/Character Lore/Aliyah/Aliyah Character Board.canvas",
     "Database - Sleeping Soldiers.base",
     "Semester Goals Visual Map.canvas",
@@ -265,7 +273,6 @@
     "Class notes",
     "publish/Game Lore/Character Lore/Yukku/Yukku Character Board.canvas",
     "publish/Game Lore/Character Lore/Yukku/Bleziyukku “Yukku” Rungzikast.md",
-    "publish/Game Lore/Character Lore/Bronzehead/Bronzehead Character Board.canvas",
     "publish/Game Lore/Character Lore/Ganadie/Ganadie Character Board.canvas",
     "publish/Game Lore/Character Lore/Jolan/Jolan Character Board.canvas",
     "publish/Game Lore/Character Lore/Jolan/Jolan of Brunsicar.md",
